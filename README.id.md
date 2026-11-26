@@ -29,7 +29,7 @@ Saya membangun hal-hal web dengan *rasa*. Fullstack developer 15 tahun yang masi
 
 Sebagian besar yang saya tahu datang dari repetisi: bangun, rusak, perbaiki, pahami. Sekolah membahas jaringan, jadi web development terjadi setelah kelas. Repositori saya biarkan publik supaya progresnya mudah dicek.
 
-**Sekarang** — Membangun small web tools setelah kelas. · Push terakhir 25 Nov 2026 · [github.com/f-wafa](https://github.com/f-wafa)
+**Sekarang** — Membangun small web tools setelah kelas. · [github.com/f-wafa](https://github.com/f-wafa)
 
 ---
 
@@ -37,7 +37,7 @@ Sebagian besar yang saya tahu datang dari repetisi: bangun, rusak, perbaiki, pah
 
 **⚠️ 📖 Still Learning ⚠️**
 
-*Perkakas* di balik karya ini.
+*Alat* di balik karya ini.
 
 ### 🌐 Languages & Frontend
 
@@ -105,5 +105,3 @@ Konsistensi di atas intensitas.
 Build kecil, perbaikan, atau pertanyaan soal proyek. Email adalah cara tercepat untuk menghubungi saya.
 
 [Email](mailto:faizsyaifulwafa@gmail.com) · [LinkedIn](https://www.linkedin.com/in/faiz-syaiful-wafa) · [Buy Me A Coffee](https://buymeacoffee.com/izzpaiizzz)
-
-<sub>Angka per 25 Nov 2026, diperbarui setiap hari. Dihasilkan oleh scripts/build-profile.mjs.</sub>
