@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="95" height="34" viewBox="0 0 95 34" role="img" aria-labelledby="title"><title id="title">Next.js</title><style>:root{--paper:#f7f5f0;--surface:#fdfbf6;--ink:#171512;--muted:#6b675e;--line:#d4cec0;--accent:#bc3d18;--accent-hover:#9c3112;--accent-contrast:#fdfbf6;--selection:#efd4c7}
+@media (prefers-color-scheme: dark){:root{--paper:#0b0b0a;--surface:#141412;--ink:#f2efe8;--muted:#a9a49a;--line:#35322c;--accent:#ff7a52;--accent-hover:#ff9473;--accent-contrast:#0b0b0a;--selection:#4a2418}}
+.badge-bg{fill:var(--surface);stroke:var(--line);stroke-width:1}
+.badge-text{fill:var(--ink);font-family:"Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;font-size:13.5px;font-weight:600;letter-spacing:.1px}
+.tech-text{font-size:13px}
+.badge-icon{color:var(--brand,var(--accent))}
+.badge-dot{stroke:var(--line);stroke-width:1}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media (prefers-color-scheme: dark){.badge-icon{color:var(--brand-dark,var(--brand,var(--accent)))}.badge-dot{stroke:var(--muted)}}
+@media (prefers-reduced-motion: no-preference){.badge-icon{animation:badge-breathe 4s ease-in-out infinite alternate}@keyframes badge-breathe{from{opacity:.78}to{opacity:1}}}</style><rect class="badge-bg" x=".5" y=".5" width="94" height="33" rx="17"/><circle class="badge-dot" cx="16" cy="17" r="5" fill="#000000"/><text class="badge-text tech-text" x="28" y="21.5">Next.js</text></svg>
