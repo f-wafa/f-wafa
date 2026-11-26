@@ -29,7 +29,7 @@ I build web things by *feel*. A 15-year-old fullstack developer in training. Ins
 
 Most of what I know came from repetition: build, break, fix, understand. School covers networking, so web development happens after class. I keep the repositories public so the progress is easy to check.
 
-**Now** — Building small web tools after class. · Last push 25 Nov 2026 · [github.com/f-wafa](https://github.com/f-wafa)
+**Now** — Building small web tools after class. · [github.com/f-wafa](https://github.com/f-wafa)
 
 ---
 

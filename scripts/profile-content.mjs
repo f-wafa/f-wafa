@@ -95,7 +95,6 @@ export const content = {
       aboutLead: "Learning *out loud*.",
       nowLabel: "Now",
       nowText: "Building small web tools after class.",
-      lastPushLabel: "Last push",
       aboutBody: [
         "I build web things by *feel*. A 15-year-old fullstack developer in training. Instinct starts the draft; DevTools and a clean console finish it.",
         "Most of what I know came from repetition: build, break, fix, understand. School covers networking, so web development happens after class. I keep the repositories public so the progress is easy to check.",
@@ -127,7 +126,6 @@ export const content = {
       aboutLead: "Belajar *dengan terbuka*.",
       nowLabel: "Sekarang",
       nowText: "Membangun small web tools setelah kelas.",
-      lastPushLabel: "Push terakhir",
       aboutBody: [
         "Saya membangun hal-hal web dengan *rasa*. Fullstack developer 15 tahun yang masih belajar. Insting memulai draft; DevTools dan console yang bersih merapikannya.",
         "Sebagian besar yang saya tahu datang dari repetisi: bangun, rusak, perbaiki, pahami. Sekolah membahas jaringan, jadi web development terjadi setelah kelas. Repositori saya biarkan publik supaya progresnya mudah dicek.",
