@@ -58,7 +58,7 @@ export function contrastRatio(a, b) {
 /* Rough advance width, enough to size a pill without pulling in a font library. */
 export function textWidth(text, size = 14) {
   const narrow = /[ilI.,'!|:;]/;
-  const wide = /[MW@#%&]/;
+  const wide = /[MWmwGOQ@#%&]/;
   return [...String(text)].reduce((width, ch) => {
     if (ch === " ") return width + size * 0.3;
     if (narrow.test(ch)) return width + size * 0.3;
