@@ -84,8 +84,14 @@ School takes most of my week, so I keep projects small enough to finish.
 The *trail* so far.
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=f-wafa&theme=jolly&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=f-wafa&layout=compact&theme=jolly&hide_border=true" alt="Top Languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=f-wafa&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=true&amp;show_icons=true&amp;rank_icon=github&amp;bg_color=141412&amp;title_color=ff7a52&amp;text_color=f2efe8&amp;icon_color=ff7a52">
+    <img src="https://github-readme-stats.shion.dev/api?username=f-wafa&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=true&amp;show_icons=true&amp;rank_icon=github&amp;bg_color=fdfbf6&amp;title_color=bc3d18&amp;text_color=171512&amp;icon_color=bc3d18" alt="GitHub Stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=f-wafa&amp;layout=compact&amp;hide_border=true&amp;langs_count=6&amp;bg_color=141412&amp;title_color=ff7a52&amp;text_color=f2efe8">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=f-wafa&amp;layout=compact&amp;hide_border=true&amp;langs_count=6&amp;bg_color=fdfbf6&amp;title_color=bc3d18&amp;text_color=171512" alt="Top Languages" />
+  </picture>
 </p>
 
 ---
@@ -95,5 +101,8 @@ The *trail* so far.
 Consistency over intensity.
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=f-wafa&theme=jolly&hide_border=true" alt="GitHub Streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=f-wafa&amp;hide_border=true&amp;background=141412&amp;border=35322c&amp;stroke=35322c&amp;ring=ff7a52&amp;fire=ff7a52&amp;currStreakNum=f2efe8&amp;sideNums=f2efe8&amp;currStreakLabel=ff7a52&amp;sideLabels=a9a49a&amp;dates=a9a49a">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=f-wafa&amp;hide_border=true&amp;background=fdfbf6&amp;border=d4cec0&amp;stroke=d4cec0&amp;ring=bc3d18&amp;fire=bc3d18&amp;currStreakNum=171512&amp;sideNums=171512&amp;currStreakLabel=bc3d18&amp;sideLabels=6b675e&amp;dates=6b675e" alt="GitHub Streak" />
+  </picture>
 </p>

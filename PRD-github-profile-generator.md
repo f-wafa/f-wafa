@@ -18,7 +18,7 @@ Jangan kerjakan seluruh fase sekaligus dalam satu putaran besar jika berisiko me
 ### Bagian 1: Persiapan & Kontrak Data (`profile-content.mjs` & `profile-data.json`)
 - Pastikan repo/working directory adalah `f-wafa/f-wafa` (`https://github.com/f-wafa/f-wafa.git`)[span_2](start_span)[span_2](end_span).
 - Baca struktur & pola utama repo referensi `WenyuChiou/WenyuChiou` (`scripts/build-profile.mjs`, `scripts/profile-content.mjs`, `scripts/profile-data.json`, `scripts/profile-figures.mjs`, `scripts/test-profile.mjs`)[span_3](start_span)[span_3](end_span).
-- Buat `scripts/profile-content.mjs` (`export default content`) berisi seluruh konten sesuai §4 dan §6: hero (`# Hi there! 👋 I'm Faiz`, `*Fullstack Developer in training & Tech Enthusiast*`), 6 badge sosial (`Buy Me A Coffee`, `LinkedIn`, `Gmail`, `Instagram`, `TikTok`, `YouTube` dengan URL persis di §4.2), `## 🌿 About Me:` (3 baris wajib + narasi seperti *"Most of what I know came from repetition: build, break, fix, understand."*), `## 💻 Tech Stack & Tools` (`**⚠️ 📖 Still Learning ⚠️**` + 3 grup & item di §4.4), serta 2 URL GitHub Stats (`jolly`, `hide_border`, `include_all_commits=true`, `count_private=true`; `top-langs` `compact`, `jolly`, `hide_border`) dan 1 URL GitHub Streaks (`jolly`, `hide_border`)[span_4](start_span)[span_4](end_span).
+- Buat `scripts/profile-content.mjs` (`export default content`) berisi seluruh konten sesuai §4 dan §6: hero (`# Hi there! 👋 I'm Faiz`, `*Fullstack Developer in training & Tech Enthusiast*`), 6 badge sosial (`Buy Me A Coffee`, `LinkedIn`, `Gmail`, `Instagram`, `TikTok`, `YouTube` dengan URL persis di §4.2), `## 🌿 About Me:` (3 baris wajib + narasi seperti *"Most of what I know came from repetition: build, break, fix, understand."*), `## 💻 Tech Stack & Tools` (`**⚠️ 📖 Still Learning ⚠️**` + 3 grup & item di §4.4), serta 2 URL GitHub Stats (`hide_border`, `include_all_commits=true`, `count_private=true`; `top-langs` `compact`, `hide_border`) dan 1 URL GitHub Streaks (`hide_border`), masing-masing versi light + dark dengan warna palet portofolio[span_4](start_span)[span_4](end_span).
 - Buat `scripts/profile-data.json` dengan field wajib `asOf` (`YYYY-MM-DD`), `own` (`f-wafa/portfolio`, `f-wafa/impress-my-teacher`, `f-wafa/code-to-snippet` beserta angka stars/forks valid), `ownForks`, dan `upstream`[span_5](start_span)[span_5](end_span).
 - **Checkpoint Bagian 1:** Pastikan kedua file valid secara sintaks dan tidak mengandung string terlarang di §4.7 (`shields.io`, `trophy`, `dist/badge`, `dist/summary`, `"AI Collaboration"`, `"AI 協作"`, `#decision-provenance`)[span_6](start_span)[span_6](end_span).
 
@@ -153,12 +153,17 @@ Implementasi badge: custom SVG (badge key → label + href), **tanpa** shields.i
 
 ### 4.5 GitHub Stats — **WAJIB ADA**
 
-- `<img src="https://github-readme-stats.shion.dev/api?username=f-wafa&theme=jolly&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />`
-- `<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=f-wafa&layout=compact&theme=jolly&hide_border=true" alt="Top Languages" />`
+- Dua kartu (`GitHub Stats`, `Top Languages`), masing-masing dibungkus `<picture>` dengan pasangan light/dark:
+  - light: `bg_color=fdfbf6`, `title_color=bc3d18`, `text_color=171512`
+  - dark: `bg_color=141412`, `title_color=ff7a52`, `text_color=f2efe8`
+- URL tetap memakai `username=f-wafa`, `hide_border=true`, `include_all_commits=true`, `count_private=true`; `top-langs` memakai `layout=compact`.
 
 ### 4.6 GitHub Streaks — **WAJIB ADA**
 
-- `<img src="https://github-readme-streak-stats.herokuapp.com/?user=f-wafa&theme=jolly&hide_border=true" alt="GitHub Streak" />`
+- Satu kartu streak dibungkus `<picture>` dengan pasangan light/dark:
+  - light: `background=fdfbf6`, `ring=bc3d18`, `currStreakNum=171512`
+  - dark: `background=141412`, `ring=ff7a52`, `currStreakNum=f2efe8`
+- URL tetap memakai `user=f-wafa` dan `hide_border=true`.
 
 ### 4.7 Aturan Output — **WAJIB** (dari repo referensi, disesuaikan)
 
@@ -189,8 +194,8 @@ Implementasi badge: custom SVG (badge key → label + href), **tanpa** shields.i
   - Sosial: 6 badge (label + href + SVG key).
   - About: 3 baris + narrative.
   - Tech: 3 grup + item + badge keys.
-  - Stats: 2 URL embed (jolly, hide_border, include_all_commits, count_private; top-langs compact/jolly/hide_border).
-  - Streaks: 1 URL embed (jolly, hide_border).
+  - Stats: 2 URL embed light + dark (hide_border, include_all_commits, count_private; top-langs compact/hide_border) dengan warna palet portofolio.
+  - Streaks: 1 URL embed light + dark (hide_border) dengan warna palet portofolio.
 - [ ] Isi `profile-data.json`: `asOf` (format `YYYY-MM-DD` valid), `own` (repo: `f-wafa/portfolio`, `f-wafa/impress-my-teacher`, `f-wafa/code-to-snippet` + stars/forks valid), `ownForks`, `upstream`.
 
 ### Fase 3 — Build & Test Lokal
