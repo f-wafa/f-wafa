@@ -97,11 +97,3 @@ Konsistensi di atas intensitas.
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=f-wafa&theme=jolly&hide_border=true" alt="GitHub Streak" />
 </p>
-
----
-
-## ✉️ Ada sesuatu yang layak *dibangun*?
-
-Build kecil, perbaikan, atau pertanyaan soal proyek. Email adalah cara tercepat untuk menghubungi saya.
-
-[Email](mailto:faizsyaifulwafa@gmail.com) · [LinkedIn](https://www.linkedin.com/in/faiz-syaiful-wafa) · [Buy Me A Coffee](https://buymeacoffee.com/izzpaiizzz)

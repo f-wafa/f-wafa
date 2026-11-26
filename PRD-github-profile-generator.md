@@ -216,7 +216,7 @@ Implementasi badge: custom SVG (badge key → label + href), **tanpa** shields.i
 - Headline utama: **"I build web things by *feel*."**
 - Sub: **"A 15-year-old fullstack developer in training. Instinct starts the draft; DevTools and a clean console finish it."**
 - Now: **"Building small web tools after class."** / **"github.com/f-wafa"** (tanggal "Last push" sengaja tidak ditampilkan: `asOf` adalah tanggal refresh data, bukan tanggal commit terakhir.)
-- Section headings: **"Learning *out loud*.**", **"Small tools, *real* repositories.**", **"The *trail* so far."**, **"Have something worth *building*?"**, **"The *kit* behind the work."**
+- Section headings: **"Learning *out loud*.**", **"Small tools, *real* repositories.**", **"The *trail* so far."**, **"The *kit* behind the work."** (bagian kontak sengaja tidak ditampilkan di README.)
 - Body: **"Most of what I know came from repetition: build, break, fix, understand."**
 - Hero README: **"Hi there! 👋 I'm Faiz"** / *"Fullstack Developer in training & Tech Enthusiast"*.
 - About lines: "🐱 I Love Cats." / "🎯 Be rich, richer than Elon Musk." / "🚀 Always Exploring & Learning."

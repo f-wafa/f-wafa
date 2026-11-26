@@ -105,7 +105,6 @@ try {
     "The *kit* behind the work.",
     "Small tools, *real* repositories.",
     "The *trail* so far.",
-    "Have something worth *building*?",
   ]) {
     assert.ok(en.includes(phrase), `README.md is missing: ${phrase}`);
   }
@@ -118,7 +117,6 @@ try {
     "*Alat* di balik karya ini.",
     "Tool kecil, repositori yang *nyata*.",
     "*Jejak* sejauh ini.",
-    "Ada sesuatu yang layak *dibangun*?",
   ]) {
     assert.ok(id.includes(phrase), `README.id.md is missing: ${phrase}`);
   }

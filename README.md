@@ -97,11 +97,3 @@ Consistency over intensity.
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=f-wafa&theme=jolly&hide_border=true" alt="GitHub Streak" />
 </p>
-
----
-
-## ✉️ Have something worth *building*?
-
-A small build, a fix, or a question about a project. Email is the fastest way to reach me.
-
-[Email](mailto:faizsyaifulwafa@gmail.com) · [LinkedIn](https://www.linkedin.com/in/faiz-syaiful-wafa) · [Buy Me A Coffee](https://buymeacoffee.com/izzpaiizzz)

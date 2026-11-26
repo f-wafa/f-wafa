@@ -112,9 +112,6 @@ export const content = {
       upstreamDesc: {},
       statsLead: "The *trail* so far.",
       streakLead: "Consistency over intensity.",
-      contactHeading: "## ✉️ Have something worth *building*?",
-      contactBody: "A small build, a fix, or a question about a project. Email is the fastest way to reach me.",
-      contactLinks: `[Email](${MAIL}) · [LinkedIn](${LINKEDIN}) · [Buy Me A Coffee](${COFFEE})`,
     },
 
     id: {
@@ -143,9 +140,6 @@ export const content = {
       upstreamDesc: {},
       statsLead: "*Jejak* sejauh ini.",
       streakLead: "Konsistensi di atas intensitas.",
-      contactHeading: "## ✉️ Ada sesuatu yang layak *dibangun*?",
-      contactBody: "Build kecil, perbaikan, atau pertanyaan soal proyek. Email adalah cara tercepat untuk menghubungi saya.",
-      contactLinks: `[Email](${MAIL}) · [LinkedIn](${LINKEDIN}) · [Buy Me A Coffee](${COFFEE})`,
     },
   },
 };

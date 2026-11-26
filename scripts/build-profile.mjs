@@ -150,15 +150,6 @@ function buildReadme(data, content, locale, prefix) {
   push(`  <img src="${content.stats.streak}" alt="GitHub Streak" />`);
   push("</p>");
   push("");
-  push("---");
-  push("");
-
-  push(locale.contactHeading);
-  push("");
-  push(locale.contactBody);
-  push("");
-  push(locale.contactLinks);
-  push("");
 
   return out.join("\n");
 }
