@@ -117,7 +117,7 @@ try {
     "Membangun small web tools setelah kelas.",
     "Push terakhir 25 Nov 2026",
     "Belajar *dengan terbuka*.",
-    "*Perkakas* di balik karya ini.",
+    "*Alat* di balik karya ini.",
     "Tool kecil, repositori yang *nyata*.",
     "*Jejak* sejauh ini.",
     "Ada sesuatu yang layak *dibangun*?",

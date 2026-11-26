@@ -165,8 +165,6 @@ function buildReadme(data, content, locale, prefix) {
   push("");
   push(locale.contactLinks);
   push("");
-  push(`<sub>${locale.footer(dateLabel(data.asOf))}</sub>`);
-  push("");
 
   return out.join("\n");
 }

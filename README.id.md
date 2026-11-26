@@ -29,7 +29,7 @@ Saya membangun hal-hal web dengan *rasa*. Fullstack developer 15 tahun yang masi
 
 Sebagian besar yang saya tahu datang dari repetisi: bangun, rusak, perbaiki, pahami. Sekolah membahas jaringan, jadi web development terjadi setelah kelas. Repositori saya biarkan publik supaya progresnya mudah dicek.
 
-**Sekarang** — Membangun small web tools setelah kelas. · [github.com/f-wafa](https://github.com/f-wafa)
+**Sekarang** — Membangun small web tools setelah kelas. · Push terakhir 25 Nov 2026 · [github.com/f-wafa](https://github.com/f-wafa)
 
 ---
 
