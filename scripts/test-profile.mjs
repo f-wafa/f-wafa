@@ -150,9 +150,10 @@ try {
   }
   for (const part of ["username=f-wafa", "hide_border=true", "include_all_commits=true", "count_private=true", "bg_color=fdfbf6", "title_color=bc3d18"]) assert.ok(content.stats.card.light.includes(part), `stats card light: ${part}`);
   for (const part of ["username=f-wafa", "bg_color=141412", "text_color=f2efe8"]) assert.ok(content.stats.card.dark.includes(part), `stats card dark: ${part}`);
-  for (const part of ["username=f-wafa", "layout=compact", "hide_border=true", "bg_color=fdfbf6"]) assert.ok(content.stats.languages.light.includes(part), `top languages: ${part}`);
-  for (const part of ["user=f-wafa", "hide_border=true", "background=fdfbf6"]) assert.ok(content.stats.streak.light.includes(part), `streak light: ${part}`);
-  for (const part of ["user=f-wafa", "background=141412", "dates=a9a49a"]) assert.ok(content.stats.streak.dark.includes(part), `streak dark: ${part}`);
+  assert.equal(content.stats.languages.light, "https://f-wafa.vercel.app/readme/languages.svg");
+  assert.equal(content.stats.languages.dark, "https://f-wafa.vercel.app/readme/languages.svg?theme=dark");
+  assert.equal(content.stats.streak.light, "https://f-wafa.vercel.app/readme/streak.svg");
+  assert.equal(content.stats.streak.dark, "https://f-wafa.vercel.app/readme/streak.svg?theme=dark");
   ok("the stats and streak cards carry light and dark palette URLs with alt text in both locales");
 
   /* images */

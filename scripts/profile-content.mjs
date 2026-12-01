@@ -80,19 +80,21 @@ export const content = {
   upstream: [],
 
   /* Light and dark URLs for the same card. build-profile.mjs wraps each pair in <picture>,
-     so GitHub picks the palette that matches the reader's theme. Colours mirror PALETTE. */
+     so GitHub picks the palette that matches the reader's theme. Colours mirror PALETTE.
+     The language and streak cards are served by the portfolio; see docs/readme-cards.md
+     before changing those URLs. */
   stats: {
     card: {
       light: "https://github-readme-stats.shion.dev/api?username=f-wafa&hide_border=true&include_all_commits=true&count_private=true&show_icons=true&rank_icon=github&bg_color=fdfbf6&title_color=bc3d18&text_color=171512&icon_color=bc3d18",
       dark: "https://github-readme-stats.shion.dev/api?username=f-wafa&hide_border=true&include_all_commits=true&count_private=true&show_icons=true&rank_icon=github&bg_color=141412&title_color=ff7a52&text_color=f2efe8&icon_color=ff7a52",
     },
     languages: {
-      light: "https://github-readme-stats.vercel.app/api/top-langs/?username=f-wafa&layout=compact&hide_border=true&langs_count=6&bg_color=fdfbf6&title_color=bc3d18&text_color=171512",
-      dark: "https://github-readme-stats.vercel.app/api/top-langs/?username=f-wafa&layout=compact&hide_border=true&langs_count=6&bg_color=141412&title_color=ff7a52&text_color=f2efe8",
+      light: "https://f-wafa.vercel.app/readme/languages.svg",
+      dark: "https://f-wafa.vercel.app/readme/languages.svg?theme=dark",
     },
     streak: {
-      light: "https://github-readme-streak-stats.herokuapp.com/?user=f-wafa&hide_border=true&background=fdfbf6&border=d4cec0&stroke=d4cec0&ring=bc3d18&fire=bc3d18&currStreakNum=171512&sideNums=171512&currStreakLabel=bc3d18&sideLabels=6b675e&dates=6b675e",
-      dark: "https://github-readme-streak-stats.herokuapp.com/?user=f-wafa&hide_border=true&background=141412&border=35322c&stroke=35322c&ring=ff7a52&fire=ff7a52&currStreakNum=f2efe8&sideNums=f2efe8&currStreakLabel=ff7a52&sideLabels=a9a49a&dates=a9a49a",
+      light: "https://f-wafa.vercel.app/readme/streak.svg",
+      dark: "https://f-wafa.vercel.app/readme/streak.svg?theme=dark",
     },
   },
 
