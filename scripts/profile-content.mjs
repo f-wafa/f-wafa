@@ -85,8 +85,8 @@ export const content = {
      before changing those URLs. */
   stats: {
     card: {
-      light: "https://github-readme-stats.shion.dev/api?username=f-wafa&hide_border=true&include_all_commits=true&count_private=true&show_icons=true&rank_icon=github&bg_color=fdfbf6&title_color=bc3d18&text_color=171512&icon_color=bc3d18",
-      dark: "https://github-readme-stats.shion.dev/api?username=f-wafa&hide_border=true&include_all_commits=true&count_private=true&show_icons=true&rank_icon=github&bg_color=141412&title_color=ff7a52&text_color=f2efe8&icon_color=ff7a52",
+      light: "https://f-wafa.vercel.app/readme/stats.svg",
+      dark: "https://f-wafa.vercel.app/readme/stats.svg?theme=dark",
     },
     languages: {
       light: "https://f-wafa.vercel.app/readme/languages.svg",

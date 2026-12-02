@@ -85,8 +85,8 @@ The *trail* so far.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=f-wafa&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=true&amp;show_icons=true&amp;rank_icon=github&amp;bg_color=141412&amp;title_color=ff7a52&amp;text_color=f2efe8&amp;icon_color=ff7a52">
-    <img src="https://github-readme-stats.shion.dev/api?username=f-wafa&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=true&amp;show_icons=true&amp;rank_icon=github&amp;bg_color=fdfbf6&amp;title_color=bc3d18&amp;text_color=171512&amp;icon_color=bc3d18" alt="GitHub Stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://f-wafa.vercel.app/readme/stats.svg?theme=dark">
+    <img src="https://f-wafa.vercel.app/readme/stats.svg" alt="GitHub Stats" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://f-wafa.vercel.app/readme/languages.svg?theme=dark">

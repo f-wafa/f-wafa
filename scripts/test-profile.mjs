@@ -148,8 +148,8 @@ try {
       assert.ok(md.includes(`<img src="${esc(content.stats[key].light)}" alt="${alt}" />`), `${locale.readme}: no light ${key}`);
     }
   }
-  for (const part of ["username=f-wafa", "hide_border=true", "include_all_commits=true", "count_private=true", "bg_color=fdfbf6", "title_color=bc3d18"]) assert.ok(content.stats.card.light.includes(part), `stats card light: ${part}`);
-  for (const part of ["username=f-wafa", "bg_color=141412", "text_color=f2efe8"]) assert.ok(content.stats.card.dark.includes(part), `stats card dark: ${part}`);
+  assert.equal(content.stats.card.light, "https://f-wafa.vercel.app/readme/stats.svg");
+  assert.equal(content.stats.card.dark, "https://f-wafa.vercel.app/readme/stats.svg?theme=dark");
   assert.equal(content.stats.languages.light, "https://f-wafa.vercel.app/readme/languages.svg");
   assert.equal(content.stats.languages.dark, "https://f-wafa.vercel.app/readme/languages.svg?theme=dark");
   assert.equal(content.stats.streak.light, "https://f-wafa.vercel.app/readme/streak.svg");
