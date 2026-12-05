@@ -74,7 +74,6 @@ School takes most of my week, so I keep projects small enough to finish.
 | Repository | What it is | Stars | Forks |
 | --- | --- | ---: | ---: |
 | [portfolio](https://github.com/f-wafa/portfolio) | The site you are reading: design, content, and the WebGL hero in one repository. | 0 | 0 |
-| [impress-my-teacher](https://github.com/f-wafa/impress-my-teacher) | Nothing, just HTML that Cisco Packet Tracer support. | 0 | 0 |
 | [code-to-snippet](https://github.com/f-wafa/code-to-snippet) | A browser tool that turns plain code into ready-to-use VS Code snippets. | 0 | 0 |
 
 ---

@@ -57,7 +57,6 @@ const TECH_GROUPS = [
 
 const OWN = [
   { name: "portfolio", href: `${GITHUB}/portfolio` },
-  { name: "impress-my-teacher", href: `${GITHUB}/impress-my-teacher` },
   { name: "code-to-snippet", href: `${GITHUB}/code-to-snippet` },
 ];
 
@@ -118,7 +117,6 @@ export const content = {
       table: { repo: "Repository", what: "What it is", stars: "Stars", forks: "Forks", merged: "Merged PRs" },
       repoDesc: {
         portfolio: "The site you are reading: design, content, and the WebGL hero in one repository.",
-        "impress-my-teacher": "Nothing, just HTML that Cisco Packet Tracer support.",
         "code-to-snippet": "A browser tool that turns plain code into ready-to-use VS Code snippets.",
       },
       upstreamHeading: "Merged into other people's projects",
@@ -146,7 +144,6 @@ export const content = {
       table: { repo: "Repositori", what: "Isinya", stars: "Bintang", forks: "Fork", merged: "PR di-merge" },
       repoDesc: {
         portfolio: "Situs yang sedang Anda baca: desain, konten, dan hero WebGL dalam satu repositori.",
-        "impress-my-teacher": "Tidak ada apa-apa, cuma HTML yang mendukung Cisco Packet Tracer.",
         "code-to-snippet": "Tool browser yang mengubah kode biasa menjadi snippet VS Code siap pakai.",
       },
       upstreamHeading: "Di-merge ke proyek orang lain",

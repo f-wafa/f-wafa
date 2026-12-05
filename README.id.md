@@ -74,7 +74,6 @@ Sekolah menyita sebagian besar waktu saya, jadi proyeknya saya jaga tetap kecil 
 | Repositori | Isinya | Bintang | Fork |
 | --- | --- | ---: | ---: |
 | [portfolio](https://github.com/f-wafa/portfolio) | Situs yang sedang Anda baca: desain, konten, dan hero WebGL dalam satu repositori. | 0 | 0 |
-| [impress-my-teacher](https://github.com/f-wafa/impress-my-teacher) | Tidak ada apa-apa, cuma HTML yang mendukung Cisco Packet Tracer. | 0 | 0 |
 | [code-to-snippet](https://github.com/f-wafa/code-to-snippet) | Tool browser yang mengubah kode biasa menjadi snippet VS Code siap pakai. | 0 | 0 |
 
 ---
