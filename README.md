@@ -3,8 +3,8 @@
 
 <div align="center">
 
-# Hi there! 👋 I'm Faiz
-  *Fullstack Developer in training & Tech Enthusiast*
+# Faiz Syaiful Wafa
+  *SMK student in network engineering. I build small web tools after class.*
 
 ---
   <a href="https://buymeacoffee.com/izzpaiizzz"><img src="assets/profile/en/btn-coffee.svg" height="40" alt="Buy Me A Coffee"></a>
@@ -17,29 +17,26 @@
 
 ---
 
-## 🌿 About Me:
+## About
 
-Learning *out loud*.
+- I'm Faiz, an SMK student in Computer Network Engineering (TKJ) in Indonesia.
+- I like cats.
 
-`🐱| I Love Cats.`<br>
-`🎯| Be rich, richer than Elon Musk.`<br>
-`🚀| Always Exploring & Learning.`
+School fills most of the week with networking. Web development happens after class: reading docs, building small tools, and fixing bugs until I understand them.
 
-I build web things by *feel*. A 15-year-old fullstack developer in training. Instinct starts the draft; DevTools and a clean console finish it.
+code-to-snippet started as a chore I kept doing by hand. The portfolio exists because the tool needed a place to live. Neither one came together in a single draft.
 
-Most of what I know came from repetition: build, break, fix, understand. School covers networking, so web development happens after class. I keep the repositories public so the progress is easy to check.
+I like interfaces that feel quick and quiet. The repositories stay public so the progress is easy to check, including the messy parts.
 
-**Now** — Building small web tools after class. · [github.com/f-wafa](https://github.com/f-wafa)
+**Now:** Building small web tools after class. · [github.com/f-wafa](https://github.com/f-wafa)
 
 ---
 
-## 💻 Tech Stack & Tools
+## Tech Stack
 
-**⚠️ 📖 Still Learning ⚠️**
+What I reach for on small projects.
 
-The *kit* behind the work.
-
-### 🌐 Languages & Frontend
+### Languages and frontend
 
 <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="assets/profile/en/tech-javascript.svg" height="32" alt="JavaScript"></a>
 <a href="https://www.typescriptlang.org/"><img src="assets/profile/en/tech-typescript.svg" height="32" alt="TypeScript"></a>
@@ -50,7 +47,7 @@ The *kit* behind the work.
 <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="assets/profile/en/tech-css.svg" height="32" alt="CSS3"></a>
 <a href="https://www.markdownguide.org/"><img src="assets/profile/en/tech-markdown.svg" height="32" alt="Markdown"></a>
 
-### ⚙️ Backend, Database & Tools
+### Backend and tools
 
 <a href="https://nodejs.org/"><img src="assets/profile/en/tech-node.svg" height="32" alt="Node.js"></a>
 <a href="https://www.mongodb.com/"><img src="assets/profile/en/tech-mongodb.svg" height="32" alt="MongoDB"></a>
@@ -58,7 +55,7 @@ The *kit* behind the work.
 <a href="https://github.com/"><img src="assets/profile/en/tech-github.svg" height="32" alt="GitHub"></a>
 <a href="https://www.npmjs.com/"><img src="assets/profile/en/tech-npm.svg" height="32" alt="npm"></a>
 
-### 🎨 Design & Hosting
+### Design and hosting
 
 <a href="https://www.figma.com/"><img src="assets/profile/en/tech-figma.svg" height="32" alt="Figma"></a>
 <a href="https://www.canva.com/"><img src="assets/profile/en/tech-canva.svg" height="32" alt="Canva"></a>
@@ -67,20 +64,20 @@ The *kit* behind the work.
 
 ---
 
-## 🛠️ Small tools, *real* repositories.
+## Projects
 
-School takes most of my week, so I keep projects small enough to finish.
+School takes most of the week, so I keep projects small enough to finish.
 
 | Repository | What it is | Stars | Forks |
 | --- | --- | ---: | ---: |
-| [portfolio](https://github.com/f-wafa/portfolio) | The site you are reading: design, content, and the WebGL hero in one repository. | 0 | 0 |
-| [code-to-snippet](https://github.com/f-wafa/code-to-snippet) | A browser tool that turns plain code into ready-to-use VS Code snippets. | 0 | 0 |
+| [portfolio](https://github.com/f-wafa/portfolio) | This site: the layout, the writing, and the WebGL hero in one repository. | 0 | 0 |
+| [code-to-snippet](https://github.com/f-wafa/code-to-snippet) | A browser tool that turns plain code into VS Code snippets, including the escaping and tab stops. | 0 | 0 |
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
-The *trail* so far.
+Pulled from my public GitHub profile.
 
 <p align="center">
   <picture>
@@ -95,9 +92,9 @@ The *trail* so far.
 
 ---
 
-## 🔥 GitHub Streaks
+## Streak
 
-Consistency over intensity.
+Days with a commit.
 
 <p align="center">
   <picture>

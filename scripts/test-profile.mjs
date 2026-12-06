@@ -66,8 +66,8 @@ try {
   for (const locale of locales) {
     const md = read(locale.readme);
     assert.ok(md.includes('<div align="center">'), `${locale.readme}: no centered hero`);
-    assert.ok(md.includes("# Hi there! 👋 I'm Faiz"), `${locale.readme}: no hero title`);
-    assert.ok(md.includes("*Fullstack Developer in training & Tech Enthusiast*"), `${locale.readme}: no tagline`);
+    assert.ok(md.includes("# Faiz Syaiful Wafa"), `${locale.readme}: no hero title`);
+    assert.ok(md.includes(`*${locale.tagline}*`), `${locale.readme}: no tagline`);
     const start = md.indexOf('<div align="center">');
     const end = md.indexOf("</div>", start);
     assert.ok(end > start, `${locale.readme}: hero is not closed`);
@@ -90,34 +90,34 @@ try {
   /* about */
   for (const locale of locales) {
     const md = read(locale.readme);
-    assert.ok(md.includes("## 🌿 About Me:"), `${locale.readme}: no About heading`);
-    assert.ok(md.includes("`🐱| I Love Cats.`<br>"), `${locale.readme}: no cats line`);
-    assert.ok(md.includes("`🎯| Be rich, richer than Elon Musk.`<br>"), `${locale.readme}: no rich line`);
-    assert.ok(md.includes("`🚀| Always Exploring & Learning.`"), `${locale.readme}: no exploring line`);
+    assert.ok(md.includes(locale.aboutHeading), `${locale.readme}: no About heading`);
+    for (const point of locale.aboutPoints) assert.ok(md.includes(`- ${point}`), `${locale.readme}: missing point: ${point}`);
+    assert.ok(md.includes(`**${locale.nowLabel}:** ${locale.nowText}`), `${locale.readme}: no now line`);
   }
   const en = read("README.md");
   for (const phrase of [
-    "I build web things by *feel*.",
-    "A 15-year-old fullstack developer in training. Instinct starts the draft; DevTools and a clean console finish it.",
-    "Most of what I know came from repetition: build, break, fix, understand.",
+    "I'm Faiz, an SMK student in Computer Network Engineering (TKJ) in Indonesia.",
+    "School fills most of the week with networking.",
+    "code-to-snippet started as a chore I kept doing by hand.",
     "Building small web tools after class.",
     "github.com/f-wafa",
-    "Learning *out loud*.",
-    "The *kit* behind the work.",
-    "Small tools, *real* repositories.",
-    "The *trail* so far.",
+    "What I reach for on small projects.",
+    "School takes most of the week, so I keep projects small enough to finish.",
+    "Pulled from my public GitHub profile.",
+    "Days with a commit.",
   ]) {
     assert.ok(en.includes(phrase), `README.md is missing: ${phrase}`);
   }
   const id = read("README.id.md");
   for (const phrase of [
-    "Saya membangun hal-hal web dengan *rasa*.",
-    "Sebagian besar yang saya tahu datang dari repetisi: bangun, rusak, perbaiki, pahami.",
-    "Membangun small web tools setelah kelas.",
-    "Belajar *dengan terbuka*.",
-    "*Alat* di balik karya ini.",
-    "Tool kecil, repositori yang *nyata*.",
-    "*Jejak* sejauh ini.",
+    "Saya Faiz, siswa SMK jurusan Teknik Komputer dan Jaringan (TKJ) di Indonesia.",
+    "Sekolah mengisi sebagian besar minggu dengan jaringan.",
+    "code-to-snippet berawal dari pekerjaan yang saya ulang terus secara manual.",
+    "Membangun alat web kecil setelah kelas.",
+    "Yang saya pakai untuk proyek kecil.",
+    "Sekolah menyita sebagian besar waktu saya, jadi proyeknya saya jaga tetap kecil supaya selesai.",
+    "Diambil dari profil GitHub publik saya.",
+    "Hari yang ada commit-nya.",
   ]) {
     assert.ok(id.includes(phrase), `README.id.md is missing: ${phrase}`);
   }
@@ -127,8 +127,8 @@ try {
   /* tech stack */
   for (const locale of locales) {
     const md = read(locale.readme);
-    assert.ok(md.includes("## 💻 Tech Stack & Tools"), `${locale.readme}: no tech heading`);
-    assert.ok(md.includes("**⚠️ 📖 Still Learning ⚠️**"), `${locale.readme}: no learning label`);
+    assert.ok(md.includes(locale.techHeading), `${locale.readme}: no tech heading`);
+    assert.ok(md.includes(locale.techIntro), `${locale.readme}: no tech intro`);
     for (const group of content.techGroups) {
       assert.ok(md.includes(`### ${group.title}`), `${locale.readme}: ${group.title}`);
       for (const item of group.items) {
@@ -141,8 +141,10 @@ try {
   /* stats and streaks */
   for (const locale of locales) {
     const md = read(locale.readme);
-    assert.ok(md.includes("## 📊 GitHub Stats"), `${locale.readme}: no stats heading`);
-    assert.ok(md.includes("## 🔥 GitHub Streaks"), `${locale.readme}: no streaks heading`);
+    assert.ok(md.includes(locale.statsHeading), `${locale.readme}: no stats heading`);
+    assert.ok(md.includes(locale.statsLead), `${locale.readme}: no stats lead`);
+    assert.ok(md.includes(locale.streakHeading), `${locale.readme}: no streak heading`);
+    assert.ok(md.includes(locale.streakLead), `${locale.readme}: no streak lead`);
     for (const [key, alt] of [["card", "GitHub Stats"], ["languages", "Top Languages"], ["streak", "GitHub Streak"]]) {
       assert.ok(md.includes(`<source media="(prefers-color-scheme: dark)" srcset="${esc(content.stats[key].dark)}">`), `${locale.readme}: no dark ${key}`);
       assert.ok(md.includes(`<img src="${esc(content.stats[key].light)}" alt="${alt}" />`), `${locale.readme}: no light ${key}`);
@@ -196,8 +198,8 @@ try {
   assert.deepEqual(imgs(en).map((image) => image.src.split("/").pop()), imgs(id).map((image) => image.src.split("/").pop()));
   const withoutSwitcher = (md, switcher) => hrefs(md).filter((href) => href !== switcher);
   assert.deepEqual(withoutSwitcher(en, "README.id.md"), withoutSwitcher(id, "README.md"));
-  for (const heading of ["## 🌿 About Me:", "## 💻 Tech Stack & Tools", "## 📊 GitHub Stats", "## 🔥 GitHub Streaks"]) {
-    assert.ok(en.includes(heading) && id.includes(heading), `heading missing from a locale: ${heading}`);
+  for (const heading of ["aboutHeading", "techHeading", "statsHeading", "streakHeading"]) {
+    assert.ok(en.includes(content.locales.en[heading]) && id.includes(content.locales.id[heading]), `heading missing from a locale: ${heading}`);
   }
   assert.ok(en.includes('<a href="README.id.md">Bahasa Indonesia</a>'));
   assert.ok(id.includes('<a href="README.md">English</a>'));

@@ -3,8 +3,8 @@
 
 <div align="center">
 
-# Hi there! 👋 I'm Faiz
-  *Fullstack Developer in training & Tech Enthusiast*
+# Faiz Syaiful Wafa
+  *Siswa SMK jurusan TKJ. Membangun alat web kecil setelah kelas.*
 
 ---
   <a href="https://buymeacoffee.com/izzpaiizzz"><img src="assets/profile/id/btn-coffee.svg" height="40" alt="Buy Me A Coffee"></a>
@@ -17,29 +17,26 @@
 
 ---
 
-## 🌿 About Me:
+## Tentang
 
-Belajar *dengan terbuka*.
+- Saya Faiz, siswa SMK jurusan Teknik Komputer dan Jaringan (TKJ) di Indonesia.
+- Saya suka kucing.
 
-`🐱| I Love Cats.`<br>
-`🎯| Be rich, richer than Elon Musk.`<br>
-`🚀| Always Exploring & Learning.`
+Sekolah mengisi sebagian besar minggu dengan jaringan. Web saya kerjakan setelah kelas: baca docs, bikin alat kecil, dan bereskan bug sampai paham.
 
-Saya membangun hal-hal web dengan *rasa*. Fullstack developer 15 tahun yang masih belajar. Insting memulai draft; DevTools dan console yang bersih merapikannya.
+code-to-snippet berawal dari pekerjaan yang saya ulang terus secara manual. Portfolio ada karena alat itu butuh tempat tinggal. Dua-duanya tidak selesai dalam sekali tulis.
 
-Sebagian besar yang saya tahu datang dari repetisi: bangun, rusak, perbaiki, pahami. Sekolah membahas jaringan, jadi web development terjadi setelah kelas. Repositori saya biarkan publik supaya progresnya mudah dicek.
+Saya suka antarmuka yang cepat dan tenang. Repo saya biarkan publik supaya progresnya bisa dicek, termasuk bagian yang masih berantakan.
 
-**Sekarang** — Membangun small web tools setelah kelas. · [github.com/f-wafa](https://github.com/f-wafa)
+**Sekarang:** Membangun alat web kecil setelah kelas. · [github.com/f-wafa](https://github.com/f-wafa)
 
 ---
 
-## 💻 Tech Stack & Tools
+## Tech Stack
 
-**⚠️ 📖 Still Learning ⚠️**
+Yang saya pakai untuk proyek kecil.
 
-*Alat* di balik karya ini.
-
-### 🌐 Languages & Frontend
+### Languages and frontend
 
 <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="assets/profile/id/tech-javascript.svg" height="32" alt="JavaScript"></a>
 <a href="https://www.typescriptlang.org/"><img src="assets/profile/id/tech-typescript.svg" height="32" alt="TypeScript"></a>
@@ -50,7 +47,7 @@ Sebagian besar yang saya tahu datang dari repetisi: bangun, rusak, perbaiki, pah
 <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="assets/profile/id/tech-css.svg" height="32" alt="CSS3"></a>
 <a href="https://www.markdownguide.org/"><img src="assets/profile/id/tech-markdown.svg" height="32" alt="Markdown"></a>
 
-### ⚙️ Backend, Database & Tools
+### Backend and tools
 
 <a href="https://nodejs.org/"><img src="assets/profile/id/tech-node.svg" height="32" alt="Node.js"></a>
 <a href="https://www.mongodb.com/"><img src="assets/profile/id/tech-mongodb.svg" height="32" alt="MongoDB"></a>
@@ -58,7 +55,7 @@ Sebagian besar yang saya tahu datang dari repetisi: bangun, rusak, perbaiki, pah
 <a href="https://github.com/"><img src="assets/profile/id/tech-github.svg" height="32" alt="GitHub"></a>
 <a href="https://www.npmjs.com/"><img src="assets/profile/id/tech-npm.svg" height="32" alt="npm"></a>
 
-### 🎨 Design & Hosting
+### Design and hosting
 
 <a href="https://www.figma.com/"><img src="assets/profile/id/tech-figma.svg" height="32" alt="Figma"></a>
 <a href="https://www.canva.com/"><img src="assets/profile/id/tech-canva.svg" height="32" alt="Canva"></a>
@@ -67,20 +64,20 @@ Sebagian besar yang saya tahu datang dari repetisi: bangun, rusak, perbaiki, pah
 
 ---
 
-## 🛠️ Tool kecil, repositori yang *nyata*.
+## Proyek
 
 Sekolah menyita sebagian besar waktu saya, jadi proyeknya saya jaga tetap kecil supaya selesai.
 
 | Repositori | Isinya | Bintang | Fork |
 | --- | --- | ---: | ---: |
-| [portfolio](https://github.com/f-wafa/portfolio) | Situs yang sedang Anda baca: desain, konten, dan hero WebGL dalam satu repositori. | 0 | 0 |
-| [code-to-snippet](https://github.com/f-wafa/code-to-snippet) | Tool browser yang mengubah kode biasa menjadi snippet VS Code siap pakai. | 0 | 0 |
+| [portfolio](https://github.com/f-wafa/portfolio) | Situs ini: tata letak, tulisan, dan hero WebGL dalam satu repo. | 0 | 0 |
+| [code-to-snippet](https://github.com/f-wafa/code-to-snippet) | Alat browser yang mengubah kode jadi snippet VS Code, termasuk escaping dan tab stop. | 0 | 0 |
 
 ---
 
-## 📊 GitHub Stats
+## Statistik GitHub
 
-*Jejak* sejauh ini.
+Diambil dari profil GitHub publik saya.
 
 <p align="center">
   <picture>
@@ -95,9 +92,9 @@ Sekolah menyita sebagian besar waktu saya, jadi proyeknya saya jaga tetap kecil 
 
 ---
 
-## 🔥 GitHub Streaks
+## Streak
 
-Konsistensi di atas intensitas.
+Hari yang ada commit-nya.
 
 <p align="center">
   <picture>
