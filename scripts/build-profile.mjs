@@ -102,7 +102,8 @@ function buildReadme(data, content, locale, prefix) {
   push(locale.techIntro);
   push("");
   for (const group of content.techGroups) {
-    push(`### ${group.title}`);
+    const title = locale.dir === "id" && group.titleId ? group.titleId : group.title;
+    push(`### ${title}`);
     push("");
     push(group.items.map((item) => `<a href="${exAttr(item.href)}"><img src="${prefix}tech-${item.key}.svg" height="32" alt="${exAttr(item.label)}"></a>`).join("\n"));
     push("");
@@ -139,8 +140,8 @@ function buildReadme(data, content, locale, prefix) {
   push(locale.statsLead);
   push("");
   push('<p align="center">');
-  push(picture(content.stats.card.light, content.stats.card.dark, "GitHub Stats"));
-  push(picture(content.stats.languages.light, content.stats.languages.dark, "Top Languages"));
+  push(picture(content.stats.card.light, content.stats.card.dark, locale.statsAlt.card));
+  push(picture(content.stats.languages.light, content.stats.languages.dark, locale.statsAlt.languages));
   push("</p>");
   push("");
   push("---");
@@ -151,7 +152,7 @@ function buildReadme(data, content, locale, prefix) {
   push(locale.streakLead);
   push("");
   push('<p align="center">');
-  push(picture(content.stats.streak.light, content.stats.streak.dark, "GitHub Streak"));
+  push(picture(content.stats.streak.light, content.stats.streak.dark, locale.statsAlt.streak));
   push("</p>");
   push("");
 

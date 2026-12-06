@@ -19,6 +19,7 @@ const TECH_GROUPS = [
   {
     key: "frontend",
     title: "Languages and frontend",
+    titleId: "Bahasa dan frontend",
     items: [
       { key: "javascript", label: "JavaScript", href: "https://developer.mozilla.org/en-US/docs/Web/JavaScript", color: "#f7df1e" },
       { key: "typescript", label: "TypeScript", href: "https://www.typescriptlang.org/", color: "#3178c6" },
@@ -33,6 +34,7 @@ const TECH_GROUPS = [
   {
     key: "backend",
     title: "Backend and tools",
+    titleId: "Backend dan alat",
     items: [
       { key: "node", label: "Node.js", href: "https://nodejs.org/", color: "#339933" },
       { key: "mongodb", label: "MongoDB", href: "https://www.mongodb.com/", color: "#4ea94b" },
@@ -44,6 +46,7 @@ const TECH_GROUPS = [
   {
     key: "design",
     title: "Design and hosting",
+    titleId: "Desain dan hosting",
     items: [
       { key: "figma", label: "Figma", href: "https://www.figma.com/", color: "#f24e1e" },
       { key: "canva", label: "Canva", href: "https://www.canva.com/", color: "#00c4cc" },
@@ -120,13 +123,14 @@ export const content = {
       reposIntro: "School takes most of the week, so I keep projects small enough to finish.",
       table: { repo: "Repository", what: "What it is", stars: "Stars", forks: "Forks", merged: "Merged PRs" },
       repoDesc: {
-        portfolio: "This site: the layout, the writing, and the WebGL hero in one repository.",
+        portfolio: "My portfolio site, with the layout, writing, and WebGL hero in one repository.",
         "code-to-snippet": "A browser tool that turns plain code into VS Code snippets, including the escaping and tab stops.",
       },
       upstreamHeading: "Merged into other people's projects",
       upstreamDesc: {},
       statsHeading: "## GitHub Stats",
       statsLead: "Pulled from my public GitHub profile.",
+      statsAlt: { card: "GitHub Stats", languages: "Top Languages", streak: "GitHub Streak" },
       streakHeading: "## Streak",
       streakLead: "Days with a commit.",
     },
@@ -137,7 +141,7 @@ export const content = {
       switchTo: "README.md",
       lang: "Bahasa Indonesia",
       switcher: '<p><a href="README.md">English</a> · <b>Bahasa Indonesia</b></p>',
-      tagline: "Siswa SMK jurusan TKJ. Membangun alat web kecil setelah kelas.",
+      tagline: "Siswa SMK jurusan Teknik Komputer dan Jaringan. Membangun alat web kecil setelah kelas.",
       aboutHeading: "## Tentang",
       aboutPoints: [
         "Saya Faiz, siswa SMK jurusan Teknik Komputer dan Jaringan (TKJ) di Indonesia.",
@@ -146,25 +150,26 @@ export const content = {
       nowLabel: "Sekarang",
       nowText: "Membangun alat web kecil setelah kelas.",
       aboutBody: [
-        "Sekolah mengisi sebagian besar minggu dengan jaringan. Web saya kerjakan setelah kelas: baca docs, bikin alat kecil, dan bereskan bug sampai paham.",
-        "code-to-snippet berawal dari pekerjaan yang saya ulang terus secara manual. Portfolio ada karena alat itu butuh tempat tinggal. Dua-duanya tidak selesai dalam sekali tulis.",
-        "Saya suka antarmuka yang cepat dan tenang. Repo saya biarkan publik supaya progresnya bisa dicek, termasuk bagian yang masih berantakan.",
+        "Sekolah mengisi sebagian besar minggu dengan jaringan. Pengembangan web saya kerjakan setelah kelas: membaca dokumentasi, membuat alat kecil, dan menyelesaikan bug hingga saya paham.",
+        "code-to-snippet berawal dari pekerjaan yang saya ulang terus secara manual. Repositori portfolio ada karena alat itu membutuhkan tempat tinggal. Keduanya tidak selesai dalam satu draf.",
+        "Saya suka antarmuka yang cepat dan tenang. Repositori saya biarkan publik supaya kemajuannya mudah diperiksa, termasuk bagian yang belum rapi.",
       ],
-      techHeading: "## Tech Stack",
-      techIntro: "Yang saya pakai untuk proyek kecil.",
+      techHeading: "## Teknologi",
+      techIntro: "Yang saya gunakan untuk proyek kecil.",
       reposHeading: "## Proyek",
-      reposIntro: "Sekolah menyita sebagian besar waktu saya, jadi proyeknya saya jaga tetap kecil supaya selesai.",
-      table: { repo: "Repositori", what: "Isinya", stars: "Bintang", forks: "Fork", merged: "PR di-merge" },
+      reposIntro: "Sekolah menyita sebagian besar waktu saya, jadi saya menjaga proyek tetap kecil agar selesai.",
+      table: { repo: "Repositori", what: "Isi", stars: "Bintang", forks: "Fork", merged: "PR digabung" },
       repoDesc: {
-        portfolio: "Situs ini: tata letak, tulisan, dan hero WebGL dalam satu repo.",
-        "code-to-snippet": "Alat browser yang mengubah kode jadi snippet VS Code, termasuk escaping dan tab stop.",
+        portfolio: "Situs portofolio saya, dengan tata letak, tulisan, dan bagian pembuka WebGL dalam satu repositori.",
+        "code-to-snippet": "Alat browser yang mengubah kode menjadi snippet VS Code, termasuk escaping dan tab stop.",
       },
       upstreamHeading: "Di-merge ke proyek orang lain",
       upstreamDesc: {},
       statsHeading: "## Statistik GitHub",
       statsLead: "Diambil dari profil GitHub publik saya.",
+      statsAlt: { card: "Statistik GitHub", languages: "Bahasa teratas", streak: "Streak GitHub" },
       streakHeading: "## Streak",
-      streakLead: "Hari yang ada commit-nya.",
+      streakLead: "Hari dengan commit.",
     },
   },
 };

@@ -4,7 +4,7 @@
 <div align="center">
 
 # Faiz Syaiful Wafa
-  *Siswa SMK jurusan TKJ. Membangun alat web kecil setelah kelas.*
+  *Siswa SMK jurusan Teknik Komputer dan Jaringan. Membangun alat web kecil setelah kelas.*
 
 ---
   <a href="https://buymeacoffee.com/izzpaiizzz"><img src="assets/profile/id/btn-coffee.svg" height="40" alt="Buy Me A Coffee"></a>
@@ -22,21 +22,21 @@
 - Saya Faiz, siswa SMK jurusan Teknik Komputer dan Jaringan (TKJ) di Indonesia.
 - Saya suka kucing.
 
-Sekolah mengisi sebagian besar minggu dengan jaringan. Web saya kerjakan setelah kelas: baca docs, bikin alat kecil, dan bereskan bug sampai paham.
+Sekolah mengisi sebagian besar minggu dengan jaringan. Pengembangan web saya kerjakan setelah kelas: membaca dokumentasi, membuat alat kecil, dan menyelesaikan bug hingga saya paham.
 
-code-to-snippet berawal dari pekerjaan yang saya ulang terus secara manual. Portfolio ada karena alat itu butuh tempat tinggal. Dua-duanya tidak selesai dalam sekali tulis.
+code-to-snippet berawal dari pekerjaan yang saya ulang terus secara manual. Repositori portfolio ada karena alat itu membutuhkan tempat tinggal. Keduanya tidak selesai dalam satu draf.
 
-Saya suka antarmuka yang cepat dan tenang. Repo saya biarkan publik supaya progresnya bisa dicek, termasuk bagian yang masih berantakan.
+Saya suka antarmuka yang cepat dan tenang. Repositori saya biarkan publik supaya kemajuannya mudah diperiksa, termasuk bagian yang belum rapi.
 
 **Sekarang:** Membangun alat web kecil setelah kelas. · [github.com/f-wafa](https://github.com/f-wafa)
 
 ---
 
-## Tech Stack
+## Teknologi
 
-Yang saya pakai untuk proyek kecil.
+Yang saya gunakan untuk proyek kecil.
 
-### Languages and frontend
+### Bahasa dan frontend
 
 <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="assets/profile/id/tech-javascript.svg" height="32" alt="JavaScript"></a>
 <a href="https://www.typescriptlang.org/"><img src="assets/profile/id/tech-typescript.svg" height="32" alt="TypeScript"></a>
@@ -47,7 +47,7 @@ Yang saya pakai untuk proyek kecil.
 <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="assets/profile/id/tech-css.svg" height="32" alt="CSS3"></a>
 <a href="https://www.markdownguide.org/"><img src="assets/profile/id/tech-markdown.svg" height="32" alt="Markdown"></a>
 
-### Backend and tools
+### Backend dan alat
 
 <a href="https://nodejs.org/"><img src="assets/profile/id/tech-node.svg" height="32" alt="Node.js"></a>
 <a href="https://www.mongodb.com/"><img src="assets/profile/id/tech-mongodb.svg" height="32" alt="MongoDB"></a>
@@ -55,7 +55,7 @@ Yang saya pakai untuk proyek kecil.
 <a href="https://github.com/"><img src="assets/profile/id/tech-github.svg" height="32" alt="GitHub"></a>
 <a href="https://www.npmjs.com/"><img src="assets/profile/id/tech-npm.svg" height="32" alt="npm"></a>
 
-### Design and hosting
+### Desain dan hosting
 
 <a href="https://www.figma.com/"><img src="assets/profile/id/tech-figma.svg" height="32" alt="Figma"></a>
 <a href="https://www.canva.com/"><img src="assets/profile/id/tech-canva.svg" height="32" alt="Canva"></a>
@@ -66,12 +66,12 @@ Yang saya pakai untuk proyek kecil.
 
 ## Proyek
 
-Sekolah menyita sebagian besar waktu saya, jadi proyeknya saya jaga tetap kecil supaya selesai.
+Sekolah menyita sebagian besar waktu saya, jadi saya menjaga proyek tetap kecil agar selesai.
 
-| Repositori | Isinya | Bintang | Fork |
+| Repositori | Isi | Bintang | Fork |
 | --- | --- | ---: | ---: |
-| [portfolio](https://github.com/f-wafa/portfolio) | Situs ini: tata letak, tulisan, dan hero WebGL dalam satu repo. | 0 | 0 |
-| [code-to-snippet](https://github.com/f-wafa/code-to-snippet) | Alat browser yang mengubah kode jadi snippet VS Code, termasuk escaping dan tab stop. | 0 | 0 |
+| [portfolio](https://github.com/f-wafa/portfolio) | Situs portofolio saya, dengan tata letak, tulisan, dan bagian pembuka WebGL dalam satu repositori. | 0 | 0 |
+| [code-to-snippet](https://github.com/f-wafa/code-to-snippet) | Alat browser yang mengubah kode menjadi snippet VS Code, termasuk escaping dan tab stop. | 0 | 0 |
 
 ---
 
@@ -82,11 +82,11 @@ Diambil dari profil GitHub publik saya.
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://f-wafa.vercel.app/readme/stats.svg?theme=dark">
-    <img src="https://f-wafa.vercel.app/readme/stats.svg" alt="GitHub Stats" />
+    <img src="https://f-wafa.vercel.app/readme/stats.svg" alt="Statistik GitHub" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://f-wafa.vercel.app/readme/languages.svg?theme=dark">
-    <img src="https://f-wafa.vercel.app/readme/languages.svg" alt="Top Languages" />
+    <img src="https://f-wafa.vercel.app/readme/languages.svg" alt="Bahasa teratas" />
   </picture>
 </p>
 
@@ -94,11 +94,11 @@ Diambil dari profil GitHub publik saya.
 
 ## Streak
 
-Hari yang ada commit-nya.
+Hari dengan commit.
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://f-wafa.vercel.app/readme/streak.svg?theme=dark">
-    <img src="https://f-wafa.vercel.app/readme/streak.svg" alt="GitHub Streak" />
+    <img src="https://f-wafa.vercel.app/readme/streak.svg" alt="Streak GitHub" />
   </picture>
 </p>

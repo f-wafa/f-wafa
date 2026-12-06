@@ -70,7 +70,7 @@ School takes most of the week, so I keep projects small enough to finish.
 
 | Repository | What it is | Stars | Forks |
 | --- | --- | ---: | ---: |
-| [portfolio](https://github.com/f-wafa/portfolio) | This site: the layout, the writing, and the WebGL hero in one repository. | 0 | 0 |
+| [portfolio](https://github.com/f-wafa/portfolio) | My portfolio site, with the layout, writing, and WebGL hero in one repository. | 0 | 0 |
 | [code-to-snippet](https://github.com/f-wafa/code-to-snippet) | A browser tool that turns plain code into VS Code snippets, including the escaping and tab stops. | 0 | 0 |
 
 ---

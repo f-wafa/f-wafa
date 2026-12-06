@@ -114,14 +114,16 @@ try {
     "Sekolah mengisi sebagian besar minggu dengan jaringan.",
     "code-to-snippet berawal dari pekerjaan yang saya ulang terus secara manual.",
     "Membangun alat web kecil setelah kelas.",
-    "Yang saya pakai untuk proyek kecil.",
-    "Sekolah menyita sebagian besar waktu saya, jadi proyeknya saya jaga tetap kecil supaya selesai.",
+    "Yang saya gunakan untuk proyek kecil.",
+    "Sekolah menyita sebagian besar waktu saya, jadi saya menjaga proyek tetap kecil agar selesai.",
     "Diambil dari profil GitHub publik saya.",
-    "Hari yang ada commit-nya.",
+    "Hari dengan commit.",
   ]) {
     assert.ok(id.includes(phrase), `README.id.md is missing: ${phrase}`);
   }
   assert.notEqual(en, id, "the two locales must not be identical");
+  assert.ok(!en.includes("This site:"), "README.md describes the site as if the reader is on it");
+  assert.ok(!id.includes("Situs ini:"), "README.id.md describes the site as if the reader is on it");
   ok("the About section is present in both locales and the required copy is in English");
 
   /* tech stack */
@@ -130,7 +132,8 @@ try {
     assert.ok(md.includes(locale.techHeading), `${locale.readme}: no tech heading`);
     assert.ok(md.includes(locale.techIntro), `${locale.readme}: no tech intro`);
     for (const group of content.techGroups) {
-      assert.ok(md.includes(`### ${group.title}`), `${locale.readme}: ${group.title}`);
+      const title = locale.dir === "id" && group.titleId ? group.titleId : group.title;
+      assert.ok(md.includes(`### ${title}`), `${locale.readme}: ${title}`);
       for (const item of group.items) {
         assert.ok(md.includes(`<a href="${item.href}"><img src="assets/profile/${locale.dir}/tech-${item.key}.svg" height="32" alt="${item.label}"></a>`), `${locale.readme}: ${item.label}`);
       }
@@ -145,7 +148,8 @@ try {
     assert.ok(md.includes(locale.statsLead), `${locale.readme}: no stats lead`);
     assert.ok(md.includes(locale.streakHeading), `${locale.readme}: no streak heading`);
     assert.ok(md.includes(locale.streakLead), `${locale.readme}: no streak lead`);
-    for (const [key, alt] of [["card", "GitHub Stats"], ["languages", "Top Languages"], ["streak", "GitHub Streak"]]) {
+    for (const key of ["card", "languages", "streak"]) {
+      const alt = locale.statsAlt[key];
       assert.ok(md.includes(`<source media="(prefers-color-scheme: dark)" srcset="${esc(content.stats[key].dark)}">`), `${locale.readme}: no dark ${key}`);
       assert.ok(md.includes(`<img src="${esc(content.stats[key].light)}" alt="${alt}" />`), `${locale.readme}: no light ${key}`);
     }
