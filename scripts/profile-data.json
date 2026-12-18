@@ -1,12 +1,14 @@
 {
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-18",
   "own": {
     "portfolio": 0,
-    "code-to-snippet": 0
+    "code-to-snippet": 0,
+    "taskvas": 1
   },
   "ownForks": {
     "portfolio": 0,
-    "code-to-snippet": 0
+    "code-to-snippet": 0,
+    "taskvas": 0
   },
   "upstream": {}
 }

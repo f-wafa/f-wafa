@@ -59,6 +59,7 @@ const TECH_GROUPS = [
 const OWN = [
   { name: "portfolio", href: `${GITHUB}/portfolio` },
   { name: "code-to-snippet", href: `${GITHUB}/code-to-snippet` },
+  { name: "taskvas", href: `${GITHUB}/taskvas` },
 ];
 
 export const content = {
@@ -114,7 +115,7 @@ export const content = {
       nowText: "Building small web tools after class.",
       aboutBody: [
         "School fills most of the week with networking. Web development happens after class: reading docs, building small tools, and fixing bugs until I understand them.",
-        "code-to-snippet started as a chore I kept doing by hand. The portfolio exists because the tool needed a place to live. Neither one came together in a single draft.",
+        "code-to-snippet started as a chore I kept doing by hand. Taskvas came from wanting a local place to review the prototypes AI agents write. The portfolio exists because the tools needed a place to live. None of them came together in a single draft.",
         "I like interfaces that feel quick and quiet. The repositories stay public so the progress is easy to check, including the messy parts.",
       ],
       techHeading: "## Tech Stack",
@@ -125,6 +126,7 @@ export const content = {
       repoDesc: {
         portfolio: "My portfolio site, with the layout, writing, and WebGL hero in one repository.",
         "code-to-snippet": "A browser tool that turns plain code into VS Code snippets, including the escaping and tab stops.",
+        taskvas: "A local task board and Figma-like canvas where AI agents write plain HTML/CSS prototypes for you to review on 127.0.0.1.",
       },
       upstreamHeading: "Merged into other people's projects",
       upstreamDesc: {},
@@ -151,7 +153,7 @@ export const content = {
       nowText: "Membangun alat web kecil setelah kelas.",
       aboutBody: [
         "Sekolah mengisi sebagian besar minggu dengan jaringan. Pengembangan web saya kerjakan setelah kelas: membaca dokumentasi, membuat alat kecil, dan menyelesaikan bug hingga saya paham.",
-        "code-to-snippet berawal dari pekerjaan yang saya ulang terus secara manual. Repositori portfolio ada karena alat itu membutuhkan tempat tinggal. Keduanya tidak selesai dalam satu draf.",
+        "code-to-snippet berawal dari pekerjaan yang saya ulang terus secara manual. Taskvas lahir dari keinginan punya tempat lokal untuk meninjau prototipe yang ditulis agen AI. Repositori portfolio ada karena alat-alat itu membutuhkan tempat tinggal. Tidak ada yang selesai dalam satu draf.",
         "Saya suka antarmuka yang cepat dan tenang. Repositori saya biarkan publik supaya kemajuannya mudah diperiksa, termasuk bagian yang belum rapi.",
       ],
       techHeading: "## Teknologi",
@@ -162,6 +164,7 @@ export const content = {
       repoDesc: {
         portfolio: "Situs portofolio saya, dengan tata letak, tulisan, dan bagian pembuka WebGL dalam satu repositori.",
         "code-to-snippet": "Alat browser yang mengubah kode menjadi snippet VS Code, termasuk escaping dan tab stop.",
+        taskvas: "Papan tugas dan kanvas ala Figma yang berjalan lokal, tempat agen AI menulis prototipe HTML/CSS polos untuk Anda tinjau di 127.0.0.1.",
       },
       upstreamHeading: "Di-merge ke proyek orang lain",
       upstreamDesc: {},

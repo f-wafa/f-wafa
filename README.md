@@ -24,7 +24,7 @@
 
 School fills most of the week with networking. Web development happens after class: reading docs, building small tools, and fixing bugs until I understand them.
 
-code-to-snippet started as a chore I kept doing by hand. The portfolio exists because the tool needed a place to live. Neither one came together in a single draft.
+code-to-snippet started as a chore I kept doing by hand. Taskvas came from wanting a local place to review the prototypes AI agents write. The portfolio exists because the tools needed a place to live. None of them came together in a single draft.
 
 I like interfaces that feel quick and quiet. The repositories stay public so the progress is easy to check, including the messy parts.
 
@@ -72,6 +72,7 @@ School takes most of the week, so I keep projects small enough to finish.
 | --- | --- | ---: | ---: |
 | [portfolio](https://github.com/f-wafa/portfolio) | My portfolio site, with the layout, writing, and WebGL hero in one repository. | 0 | 0 |
 | [code-to-snippet](https://github.com/f-wafa/code-to-snippet) | A browser tool that turns plain code into VS Code snippets, including the escaping and tab stops. | 0 | 0 |
+| [taskvas](https://github.com/f-wafa/taskvas) | A local task board and Figma-like canvas where AI agents write plain HTML/CSS prototypes for you to review on 127.0.0.1. | 1 | 0 |
 
 ---
 

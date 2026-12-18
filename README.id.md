@@ -24,7 +24,7 @@
 
 Sekolah mengisi sebagian besar minggu dengan jaringan. Pengembangan web saya kerjakan setelah kelas: membaca dokumentasi, membuat alat kecil, dan menyelesaikan bug hingga saya paham.
 
-code-to-snippet berawal dari pekerjaan yang saya ulang terus secara manual. Repositori portfolio ada karena alat itu membutuhkan tempat tinggal. Keduanya tidak selesai dalam satu draf.
+code-to-snippet berawal dari pekerjaan yang saya ulang terus secara manual. Taskvas lahir dari keinginan punya tempat lokal untuk meninjau prototipe yang ditulis agen AI. Repositori portfolio ada karena alat-alat itu membutuhkan tempat tinggal. Tidak ada yang selesai dalam satu draf.
 
 Saya suka antarmuka yang cepat dan tenang. Repositori saya biarkan publik supaya kemajuannya mudah diperiksa, termasuk bagian yang belum rapi.
 
@@ -72,6 +72,7 @@ Sekolah menyita sebagian besar waktu saya, jadi saya menjaga proyek tetap kecil 
 | --- | --- | ---: | ---: |
 | [portfolio](https://github.com/f-wafa/portfolio) | Situs portofolio saya, dengan tata letak, tulisan, dan bagian pembuka WebGL dalam satu repositori. | 0 | 0 |
 | [code-to-snippet](https://github.com/f-wafa/code-to-snippet) | Alat browser yang mengubah kode menjadi snippet VS Code, termasuk escaping dan tab stop. | 0 | 0 |
+| [taskvas](https://github.com/f-wafa/taskvas) | Papan tugas dan kanvas ala Figma yang berjalan lokal, tempat agen AI menulis prototipe HTML/CSS polos untuk Anda tinjau di 127.0.0.1. | 1 | 0 |
 
 ---
 
