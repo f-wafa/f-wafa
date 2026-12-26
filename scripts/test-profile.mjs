@@ -210,20 +210,18 @@ try {
   for (const locale of locales) {
     const md = read(locale.readme);
     const header = md.split("\n").find((line) => line.startsWith(`| ${locale.table.repo} |`));
-    assert.ok(header === `| ${locale.table.repo} | ${locale.table.what} |`, `${locale.readme}: project table should have two columns`);
+    assert.ok(header === `| ${locale.table.repo} | ${locale.table.what} | ${locale.table.stars} |`, `${locale.readme}: project table should have three columns`);
     for (const repo of content.own) {
       const row = md.split("\n").find((line) => line.includes(`[${repo.name}](${repo.href})`));
       assert.ok(row, `${locale.readme}: no row for ${repo.name}`);
-      assert.ok(row.includes(locale.repoDesc[repo.name]), `${locale.readme}: ${repo.name} description`);
+      const cells = row.split("|").slice(1, -1).map((part) => part.trim());
+      assert.equal(cells.length, 3, `${locale.readme}: ${repo.name} should have three cells`);
+      assert.ok(row.startsWith(`| [${repo.name}](${repo.href}) | ${locale.repoDesc[repo.name]} |`), `${locale.readme}: ${repo.name} name and description`);
       const stars = data.own[repo.name];
-      const forks = data.ownForks[repo.name];
-      if (stars > 0) assert.ok(row.includes(`★ ${n(stars)}`), `${locale.readme}: ${repo.name} stars`);
-      else assert.ok(!row.includes("★"), `${locale.readme}: ${repo.name} shows a zero star count`);
-      if (forks > 0) assert.ok(row.includes(`${n(forks)} fork${forks === 1 ? "" : "s"}`), `${locale.readme}: ${repo.name} forks`);
-      else assert.ok(!row.includes(" fork"), `${locale.readme}: ${repo.name} shows a zero fork count`);
+      assert.equal(cells[2], stars > 0 ? n(stars) : "—", `${locale.readme}: ${repo.name} stars column`);
     }
   }
-  ok("the project table keeps two columns and only shows non-zero stars or forks");
+  ok("the project table has a separate stars column and hides zeroes as an em dash");
 
   /* validate */
   {

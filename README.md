@@ -14,11 +14,11 @@
 
 ## Projects
 
-| Project | What it is |
-| --- | --- |
-| [portfolio](https://github.com/f-wafa/portfolio) | My portfolio site: layout, writing, and a WebGL hero, all in one repository. |
-| [code-to-snippet](https://github.com/f-wafa/code-to-snippet) | A browser tool that turns plain code into VS Code snippets, escaping and tab stops included. |
-| [taskvas](https://github.com/f-wafa/taskvas) · ★ 1 | A local task board and Figma-like canvas where AI agents write plain HTML/CSS prototypes for you to review on 127.0.0.1. |
+| Project | What it is | Stars |
+| --- | --- | ---: |
+| [portfolio](https://github.com/f-wafa/portfolio) | My portfolio site: layout, writing, and a WebGL hero, all in one repository. | — |
+| [code-to-snippet](https://github.com/f-wafa/code-to-snippet) | A browser tool that turns plain code into VS Code snippets, escaping and tab stops included. | — |
+| [taskvas](https://github.com/f-wafa/taskvas) | A local task board and Figma-like canvas where AI agents write plain HTML/CSS prototypes for you to review on 127.0.0.1. | 1 |
 
 ## About
 

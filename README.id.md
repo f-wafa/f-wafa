@@ -14,11 +14,11 @@
 
 ## Proyek
 
-| Proyek | Apa isinya |
-| --- | --- |
-| [portfolio](https://github.com/f-wafa/portfolio) | Situs portofolio saya: tata letak, tulisan, dan pembuka WebGL, semuanya di satu repo. |
-| [code-to-snippet](https://github.com/f-wafa/code-to-snippet) | Alat browser yang mengubah kode jadi snippet VS Code, lengkap dengan escaping dan tab stop. |
-| [taskvas](https://github.com/f-wafa/taskvas) · ★ 1 | Papan tugas dan kanvas ala Figma yang jalan di komputer sendiri. Agen AI menulis prototipe HTML/CSS polos untuk ditinjau di 127.0.0.1. |
+| Proyek | Apa isinya | Bintang |
+| --- | --- | ---: |
+| [portfolio](https://github.com/f-wafa/portfolio) | Situs portofolio saya: tata letak, tulisan, dan pembuka WebGL, semuanya di satu repo. | — |
+| [code-to-snippet](https://github.com/f-wafa/code-to-snippet) | Alat browser yang mengubah kode jadi snippet VS Code, lengkap dengan escaping dan tab stop. | — |
+| [taskvas](https://github.com/f-wafa/taskvas) | Papan tugas dan kanvas ala Figma yang jalan di komputer sendiri. Agen AI menulis prototipe HTML/CSS polos untuk ditinjau di 127.0.0.1. | 1 |
 
 ## Tentang
 

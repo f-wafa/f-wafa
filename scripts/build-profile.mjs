@@ -64,14 +64,6 @@ export function validate(data, content = defaultContent) {
 function buildReadme(data, content, locale, prefix) {
   const out = [];
   const push = (...lines) => out.push(...lines);
-  const repoMeta = (repo) => {
-    const stars = data.own[repo.name];
-    const forks = data.ownForks[repo.name];
-    return [
-      stars > 0 ? `★ ${n(stars)}` : null,
-      forks > 0 ? `${n(forks)} fork${forks === 1 ? "" : "s"}` : null,
-    ].filter(Boolean).join(" · ");
-  };
 
   push(NOTICE);
   push(locale.switcher);
@@ -89,11 +81,11 @@ function buildReadme(data, content, locale, prefix) {
 
   push(locale.reposHeading);
   push("");
-  push(`| ${locale.table.repo} | ${locale.table.what} |`);
-  push("| --- | --- |");
+  push(`| ${locale.table.repo} | ${locale.table.what} | ${locale.table.stars} |`);
+  push("| --- | --- | ---: |");
   for (const repo of content.own) {
-    const meta = repoMeta(repo);
-    push(`| [${repo.name}](${repo.href})${meta ? ` · ${meta}` : ""} | ${cell(locale.repoDesc[repo.name])} |`);
+    const stars = data.own[repo.name];
+    push(`| [${repo.name}](${repo.href}) | ${cell(locale.repoDesc[repo.name])} | ${stars > 0 ? n(stars) : "—"} |`);
   }
   push("");
   if (content.upstream.length) {
