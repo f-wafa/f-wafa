@@ -87,12 +87,10 @@ function frame(width, height, title, body) {
 
 /* 24x24 line icons. Kept simple on purpose: a badge is a signpost, not an illustration. */
 const ICONS = {
-  coffee: `<path d="M5 8h11v6a5 5 0 0 1-5 5H10a5 5 0 0 1-5-5z"/><path d="M16 10h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M8 3v2.5M12 3v2.5"/>`,
+  site: `<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.7 2.6 15.3 0 18M12 3c-2.6 2.7-2.6 15.3 0 18"/>`,
   linkedin: `<rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4"/>`,
   mail: `<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/>`,
   instagram: `<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r=".8"/>`,
-  tiktok: `<path d="M14 4v9.5a4 4 0 1 1-4-4"/><path d="M14 4c.9 2 2.4 3.1 4.2 3.4"/>`,
-  youtube: `<rect x="2.5" y="6" width="19" height="12" rx="4"/><path d="m10.5 9.5 4.5 2.5-4.5 2.5z"/>`,
 };
 
 export function socialBadge({ label, icon, accent = LIGHT.accent, accentDark = accent }) {

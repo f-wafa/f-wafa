@@ -4,81 +4,43 @@
 <div align="center">
 
 # Faiz Syaiful Wafa
-  *SMK student in network engineering. I build small web tools after class.*
+  *Networking at school, web after class. I build small web tools for my own everyday problems.*
 
----
-  <a href="https://buymeacoffee.com/izzpaiizzz"><img src="assets/profile/en/btn-coffee.svg" height="40" alt="Buy Me A Coffee"></a>
+  <a href="https://f-wafa.vercel.app"><img src="assets/profile/en/btn-site.svg" height="40" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/faiz-syaiful-wafa"><img src="assets/profile/en/btn-linkedin.svg" height="40" alt="LinkedIn"></a>
   <a href="mailto:faizsyaifulwafa@gmail.com"><img src="assets/profile/en/btn-gmail.svg" height="40" alt="Gmail"></a>
   <a href="https://instagram.com/izzpaiizzz"><img src="assets/profile/en/btn-instagram.svg" height="40" alt="Instagram"></a>
-  <a href="https://tiktok.com/@izzpaiizzz"><img src="assets/profile/en/btn-tiktok.svg" height="40" alt="TikTok"></a>
-  <a href="https://youtube.com/@izzpaiiiizzzz"><img src="assets/profile/en/btn-youtube.svg" height="40" alt="YouTube"></a>
 </div>
 
----
+## Projects
+
+| Project | What it is |
+| --- | --- |
+| [portfolio](https://github.com/f-wafa/portfolio) | My portfolio site: layout, writing, and a WebGL hero, all in one repository. |
+| [code-to-snippet](https://github.com/f-wafa/code-to-snippet) | A browser tool that turns plain code into VS Code snippets, escaping and tab stops included. |
+| [taskvas](https://github.com/f-wafa/taskvas) · ★ 1 | A local task board and Figma-like canvas where AI agents write plain HTML/CSS prototypes for you to review on 127.0.0.1. |
 
 ## About
 
-- I'm Faiz, an SMK student in Computer Network Engineering (TKJ) in Indonesia.
-- I like cats.
+I'm Faiz, an SMK student in Computer Network Engineering (TKJ) in Indonesia. Most of my school week goes to networking; web development starts after class. I usually read docs, build small tools, and fix bugs until I really understand them.
 
-School fills most of the week with networking. Web development happens after class: reading docs, building small tools, and fixing bugs until I understand them.
-
-code-to-snippet started as a chore I kept doing by hand. Taskvas came from wanting a local place to review the prototypes AI agents write. The portfolio exists because the tools needed a place to live. None of them came together in a single draft.
-
-I like interfaces that feel quick and quiet. The repositories stay public so the progress is easy to check, including the messy parts.
-
-**Now:** Building small web tools after class. · [github.com/f-wafa](https://github.com/f-wafa)
-
----
+code-to-snippet started as a manual chore I kept repeating. Taskvas exists because I wanted a local place to review prototypes written by AI agents. The portfolio gives those tools a home. I like interfaces that feel quick and quiet, and I keep my repositories public so progress is easy to check, including the parts that are still messy. I also like cats.
 
 ## Tech Stack
 
-What I reach for on small projects.
-
-### Languages and frontend
-
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="assets/profile/en/tech-javascript.svg" height="32" alt="JavaScript"></a>
 <a href="https://www.typescriptlang.org/"><img src="assets/profile/en/tech-typescript.svg" height="32" alt="TypeScript"></a>
 <a href="https://react.dev/"><img src="assets/profile/en/tech-react.svg" height="32" alt="React"></a>
 <a href="https://nextjs.org/"><img src="assets/profile/en/tech-nextjs.svg" height="32" alt="Next.js"></a>
 <a href="https://tailwindcss.com/"><img src="assets/profile/en/tech-tailwind.svg" height="32" alt="Tailwind CSS"></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="assets/profile/en/tech-html.svg" height="32" alt="HTML5"></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="assets/profile/en/tech-css.svg" height="32" alt="CSS3"></a>
-<a href="https://www.markdownguide.org/"><img src="assets/profile/en/tech-markdown.svg" height="32" alt="Markdown"></a>
-
-### Backend and tools
-
 <a href="https://nodejs.org/"><img src="assets/profile/en/tech-node.svg" height="32" alt="Node.js"></a>
 <a href="https://www.mongodb.com/"><img src="assets/profile/en/tech-mongodb.svg" height="32" alt="MongoDB"></a>
 <a href="https://git-scm.com/"><img src="assets/profile/en/tech-git.svg" height="32" alt="Git"></a>
-<a href="https://github.com/"><img src="assets/profile/en/tech-github.svg" height="32" alt="GitHub"></a>
-<a href="https://www.npmjs.com/"><img src="assets/profile/en/tech-npm.svg" height="32" alt="npm"></a>
-
-### Design and hosting
-
 <a href="https://www.figma.com/"><img src="assets/profile/en/tech-figma.svg" height="32" alt="Figma"></a>
-<a href="https://www.canva.com/"><img src="assets/profile/en/tech-canva.svg" height="32" alt="Canva"></a>
-<a href="https://vercel.com/"><img src="assets/profile/en/tech-vercel.svg" height="32" alt="Vercel"></a>
-<a href="https://pages.github.com/"><img src="assets/profile/en/tech-pages.svg" height="32" alt="GitHub Pages"></a>
 
----
+<details>
+<summary>GitHub Stats</summary>
 
-## Projects
-
-School takes most of the week, so I keep projects small enough to finish.
-
-| Repository | What it is | Stars | Forks |
-| --- | --- | ---: | ---: |
-| [portfolio](https://github.com/f-wafa/portfolio) | My portfolio site, with the layout, writing, and WebGL hero in one repository. | 0 | 0 |
-| [code-to-snippet](https://github.com/f-wafa/code-to-snippet) | A browser tool that turns plain code into VS Code snippets, including the escaping and tab stops. | 0 | 0 |
-| [taskvas](https://github.com/f-wafa/taskvas) | A local task board and Figma-like canvas where AI agents write plain HTML/CSS prototypes for you to review on 127.0.0.1. | 1 | 0 |
-
----
-
-## GitHub Stats
-
-Pulled from my public GitHub profile.
+<p>Pulled from my public GitHub profile.</p>
 
 <p align="center">
   <picture>
@@ -89,17 +51,10 @@ Pulled from my public GitHub profile.
     <source media="(prefers-color-scheme: dark)" srcset="https://f-wafa.vercel.app/readme/languages.svg?theme=dark">
     <img src="https://f-wafa.vercel.app/readme/languages.svg" alt="Top Languages" />
   </picture>
-</p>
-
----
-
-## Streak
-
-Days with a commit.
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://f-wafa.vercel.app/readme/streak.svg?theme=dark">
     <img src="https://f-wafa.vercel.app/readme/streak.svg" alt="GitHub Streak" />
   </picture>
 </p>
+
+</details>

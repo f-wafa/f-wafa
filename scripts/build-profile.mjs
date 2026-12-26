@@ -64,6 +64,14 @@ export function validate(data, content = defaultContent) {
 function buildReadme(data, content, locale, prefix) {
   const out = [];
   const push = (...lines) => out.push(...lines);
+  const repoMeta = (repo) => {
+    const stars = data.own[repo.name];
+    const forks = data.ownForks[repo.name];
+    return [
+      stars > 0 ? `★ ${n(stars)}` : null,
+      forks > 0 ? `${n(forks)} fork${forks === 1 ? "" : "s"}` : null,
+    ].filter(Boolean).join(" · ");
+  };
 
   push(NOTICE);
   push(locale.switcher);
@@ -73,52 +81,19 @@ function buildReadme(data, content, locale, prefix) {
   push(`# ${content.hero.title}`);
   push(`  *${locale.tagline}*`);
   push("");
-  push("---");
   for (const social of content.socials) {
     push(`  <a href="${exAttr(social.href)}"><img src="${prefix}btn-${social.key}.svg" height="40" alt="${exAttr(social.label)}"></a>`);
   }
   push("</div>");
   push("");
-  push("---");
-  push("");
-
-  push(locale.aboutHeading);
-  push("");
-  for (const point of locale.aboutPoints) {
-    push(`- ${point}`);
-  }
-  push("");
-  for (const paragraph of locale.aboutBody) {
-    push(paragraph);
-    push("");
-  }
-  push(`**${locale.nowLabel}:** ${locale.nowText} · [github.com/${content.login}](${content.github})`);
-  push("");
-  push("---");
-  push("");
-
-  push(locale.techHeading);
-  push("");
-  push(locale.techIntro);
-  push("");
-  for (const group of content.techGroups) {
-    const title = locale.dir === "id" && group.titleId ? group.titleId : group.title;
-    push(`### ${title}`);
-    push("");
-    push(group.items.map((item) => `<a href="${exAttr(item.href)}"><img src="${prefix}tech-${item.key}.svg" height="32" alt="${exAttr(item.label)}"></a>`).join("\n"));
-    push("");
-  }
-  push("---");
-  push("");
 
   push(locale.reposHeading);
   push("");
-  push(locale.reposIntro);
-  push("");
-  push(`| ${locale.table.repo} | ${locale.table.what} | ${locale.table.stars} | ${locale.table.forks} |`);
-  push("| --- | --- | ---: | ---: |");
+  push(`| ${locale.table.repo} | ${locale.table.what} |`);
+  push("| --- | --- |");
   for (const repo of content.own) {
-    push(`| [${repo.name}](${repo.href}) | ${cell(locale.repoDesc[repo.name])} | ${n(data.own[repo.name])} | ${n(data.ownForks[repo.name])} |`);
+    const meta = repoMeta(repo);
+    push(`| [${repo.name}](${repo.href})${meta ? ` · ${meta}` : ""} | ${cell(locale.repoDesc[repo.name])} |`);
   }
   push("");
   if (content.upstream.length) {
@@ -132,28 +107,31 @@ function buildReadme(data, content, locale, prefix) {
     }
     push("");
   }
-  push("---");
+
+  push(locale.aboutHeading);
+  push("");
+  for (const paragraph of locale.aboutBody) {
+    push(paragraph);
+    push("");
+  }
+
+  push(locale.techHeading);
+  push("");
+  push(content.techStack.map((item) => `<a href="${exAttr(item.href)}"><img src="${prefix}tech-${item.key}.svg" height="32" alt="${exAttr(item.label)}"></a>`).join("\n"));
   push("");
 
-  push(locale.statsHeading);
+  push("<details>");
+  push(`<summary>${locale.statsHeading}</summary>`);
   push("");
-  push(locale.statsLead);
+  push(`<p>${locale.statsLead}</p>`);
   push("");
   push('<p align="center">');
   push(picture(content.stats.card.light, content.stats.card.dark, locale.statsAlt.card));
   push(picture(content.stats.languages.light, content.stats.languages.dark, locale.statsAlt.languages));
-  push("</p>");
-  push("");
-  push("---");
-  push("");
-
-  push(locale.streakHeading);
-  push("");
-  push(locale.streakLead);
-  push("");
-  push('<p align="center">');
   push(picture(content.stats.streak.light, content.stats.streak.dark, locale.statsAlt.streak));
   push("</p>");
+  push("");
+  push("</details>");
   push("");
 
   return out.join("\n");
@@ -171,10 +149,8 @@ export function render(data, content = defaultContent) {
     for (const social of content.socials) {
       files.set(`${prefix}btn-${social.key}.svg`, socialBadge(social));
     }
-    for (const group of content.techGroups) {
-      for (const item of group.items) {
-        files.set(`${prefix}tech-${item.key}.svg`, techBadge(item));
-      }
+    for (const item of content.techStack) {
+      files.set(`${prefix}tech-${item.key}.svg`, techBadge(item));
     }
     files.set(locale.readme, buildReadme(data, content, locale, prefix));
   }

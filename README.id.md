@@ -4,81 +4,43 @@
 <div align="center">
 
 # Faiz Syaiful Wafa
-  *Siswa SMK jurusan Teknik Komputer dan Jaringan. Membangun alat web kecil setelah kelas.*
+  *Jaringan di sekolah, web sepulang sekolah. Saya bikin alat web kecil untuk urusan saya sendiri.*
 
----
-  <a href="https://buymeacoffee.com/izzpaiizzz"><img src="assets/profile/id/btn-coffee.svg" height="40" alt="Buy Me A Coffee"></a>
+  <a href="https://f-wafa.vercel.app"><img src="assets/profile/id/btn-site.svg" height="40" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/faiz-syaiful-wafa"><img src="assets/profile/id/btn-linkedin.svg" height="40" alt="LinkedIn"></a>
   <a href="mailto:faizsyaifulwafa@gmail.com"><img src="assets/profile/id/btn-gmail.svg" height="40" alt="Gmail"></a>
   <a href="https://instagram.com/izzpaiizzz"><img src="assets/profile/id/btn-instagram.svg" height="40" alt="Instagram"></a>
-  <a href="https://tiktok.com/@izzpaiizzz"><img src="assets/profile/id/btn-tiktok.svg" height="40" alt="TikTok"></a>
-  <a href="https://youtube.com/@izzpaiiiizzzz"><img src="assets/profile/id/btn-youtube.svg" height="40" alt="YouTube"></a>
 </div>
 
----
+## Proyek
+
+| Proyek | Apa isinya |
+| --- | --- |
+| [portfolio](https://github.com/f-wafa/portfolio) | Situs portofolio saya: tata letak, tulisan, dan pembuka WebGL, semuanya di satu repo. |
+| [code-to-snippet](https://github.com/f-wafa/code-to-snippet) | Alat browser yang mengubah kode jadi snippet VS Code, lengkap dengan escaping dan tab stop. |
+| [taskvas](https://github.com/f-wafa/taskvas) · ★ 1 | Papan tugas dan kanvas ala Figma yang jalan di komputer sendiri. Agen AI menulis prototipe HTML/CSS polos untuk ditinjau di 127.0.0.1. |
 
 ## Tentang
 
-- Saya Faiz, siswa SMK jurusan Teknik Komputer dan Jaringan (TKJ) di Indonesia.
-- Saya suka kucing.
+Saya Faiz, siswa SMK jurusan Teknik Komputer dan Jaringan (TKJ) di Indonesia. Sebagian besar minggu sekolah habis untuk belajar jaringan; ngoding web baru mulai sepulang sekolah. Biasanya saya baca dokumentasi, bikin alat kecil, lalu membereskan bug sampai benar-benar paham.
 
-Sekolah mengisi sebagian besar minggu dengan jaringan. Pengembangan web saya kerjakan setelah kelas: membaca dokumentasi, membuat alat kecil, dan menyelesaikan bug hingga saya paham.
-
-code-to-snippet berawal dari pekerjaan yang saya ulang terus secara manual. Taskvas lahir dari keinginan punya tempat lokal untuk meninjau prototipe yang ditulis agen AI. Repositori portfolio ada karena alat-alat itu membutuhkan tempat tinggal. Tidak ada yang selesai dalam satu draf.
-
-Saya suka antarmuka yang cepat dan tenang. Repositori saya biarkan publik supaya kemajuannya mudah diperiksa, termasuk bagian yang belum rapi.
-
-**Sekarang:** Membangun alat web kecil setelah kelas. · [github.com/f-wafa](https://github.com/f-wafa)
-
----
+code-to-snippet berawal dari pekerjaan manual yang saya ulang terus. Taskvas ada karena saya ingin tempat lokal untuk meninjau prototipe buatan agen AI. Situs portofolio ada supaya alat-alat itu punya rumah. Saya suka antarmuka yang cepat dan tenang. Repo saya biarkan publik supaya progresnya bisa dicek siapa saja, termasuk bagian yang masih berantakan. Saya juga suka kucing.
 
 ## Teknologi
 
-Yang saya gunakan untuk proyek kecil.
-
-### Bahasa dan frontend
-
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="assets/profile/id/tech-javascript.svg" height="32" alt="JavaScript"></a>
 <a href="https://www.typescriptlang.org/"><img src="assets/profile/id/tech-typescript.svg" height="32" alt="TypeScript"></a>
 <a href="https://react.dev/"><img src="assets/profile/id/tech-react.svg" height="32" alt="React"></a>
 <a href="https://nextjs.org/"><img src="assets/profile/id/tech-nextjs.svg" height="32" alt="Next.js"></a>
 <a href="https://tailwindcss.com/"><img src="assets/profile/id/tech-tailwind.svg" height="32" alt="Tailwind CSS"></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="assets/profile/id/tech-html.svg" height="32" alt="HTML5"></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="assets/profile/id/tech-css.svg" height="32" alt="CSS3"></a>
-<a href="https://www.markdownguide.org/"><img src="assets/profile/id/tech-markdown.svg" height="32" alt="Markdown"></a>
-
-### Backend dan alat
-
 <a href="https://nodejs.org/"><img src="assets/profile/id/tech-node.svg" height="32" alt="Node.js"></a>
 <a href="https://www.mongodb.com/"><img src="assets/profile/id/tech-mongodb.svg" height="32" alt="MongoDB"></a>
 <a href="https://git-scm.com/"><img src="assets/profile/id/tech-git.svg" height="32" alt="Git"></a>
-<a href="https://github.com/"><img src="assets/profile/id/tech-github.svg" height="32" alt="GitHub"></a>
-<a href="https://www.npmjs.com/"><img src="assets/profile/id/tech-npm.svg" height="32" alt="npm"></a>
-
-### Desain dan hosting
-
 <a href="https://www.figma.com/"><img src="assets/profile/id/tech-figma.svg" height="32" alt="Figma"></a>
-<a href="https://www.canva.com/"><img src="assets/profile/id/tech-canva.svg" height="32" alt="Canva"></a>
-<a href="https://vercel.com/"><img src="assets/profile/id/tech-vercel.svg" height="32" alt="Vercel"></a>
-<a href="https://pages.github.com/"><img src="assets/profile/id/tech-pages.svg" height="32" alt="GitHub Pages"></a>
 
----
+<details>
+<summary>Statistik GitHub</summary>
 
-## Proyek
-
-Sekolah menyita sebagian besar waktu saya, jadi saya menjaga proyek tetap kecil agar selesai.
-
-| Repositori | Isi | Bintang | Fork |
-| --- | --- | ---: | ---: |
-| [portfolio](https://github.com/f-wafa/portfolio) | Situs portofolio saya, dengan tata letak, tulisan, dan bagian pembuka WebGL dalam satu repositori. | 0 | 0 |
-| [code-to-snippet](https://github.com/f-wafa/code-to-snippet) | Alat browser yang mengubah kode menjadi snippet VS Code, termasuk escaping dan tab stop. | 0 | 0 |
-| [taskvas](https://github.com/f-wafa/taskvas) | Papan tugas dan kanvas ala Figma yang berjalan lokal, tempat agen AI menulis prototipe HTML/CSS polos untuk Anda tinjau di 127.0.0.1. | 1 | 0 |
-
----
-
-## Statistik GitHub
-
-Diambil dari profil GitHub publik saya.
+<p>Diambil dari profil GitHub publik saya.</p>
 
 <p align="center">
   <picture>
@@ -89,17 +51,10 @@ Diambil dari profil GitHub publik saya.
     <source media="(prefers-color-scheme: dark)" srcset="https://f-wafa.vercel.app/readme/languages.svg?theme=dark">
     <img src="https://f-wafa.vercel.app/readme/languages.svg" alt="Bahasa teratas" />
   </picture>
-</p>
-
----
-
-## Streak
-
-Hari dengan commit.
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://f-wafa.vercel.app/readme/streak.svg?theme=dark">
     <img src="https://f-wafa.vercel.app/readme/streak.svg" alt="Streak GitHub" />
   </picture>
 </p>
+
+</details>
