@@ -20,6 +20,8 @@
 | [code-to-snippet](https://github.com/f-wafa/code-to-snippet) | A browser tool that turns plain code into VS Code snippets, escaping and tab stops included. | — |
 | [taskvas](https://github.com/f-wafa/taskvas) | A local task board and Figma-like canvas where AI agents write plain HTML/CSS prototypes for you to review on 127.0.0.1. | 1 |
 
+[See 2 more repositories on GitHub →](https://github.com/f-wafa?tab=repositories)
+
 ## About
 
 I'm Faiz, an SMK student in Computer Network Engineering (TKJ) in Indonesia. Most of my school week goes to networking; web development starts after class. I usually read docs, build small tools, and fix bugs until I really understand them.
@@ -58,5 +60,3 @@ code-to-snippet started as a manual chore I kept repeating. Taskvas exists becau
 </p>
 
 </details>
-
-<!-- https://github.com/alvinindra/bahasa-skills -->

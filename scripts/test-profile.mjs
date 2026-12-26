@@ -149,7 +149,8 @@ try {
       assert.ok(details.includes(`<source media="(prefers-color-scheme: dark)" srcset="${esc(content.stats[key].dark)}">`), `${locale.readme}: no dark ${key}`);
       assert.ok(details.includes(`<img src="${esc(content.stats[key].light)}" alt="${alt}" />`), `${locale.readme}: no light ${key}`);
     }
-    assert.ok(md.endsWith(`</details>\n\n<!-- https://github.com/alvinindra/bahasa-skills -->\n`), `${locale.readme}: credit comment is not the last line`);
+    if (locale.dir === "id") assert.ok(md.endsWith(`</details>\n\n<!-- https://github.com/alvinindra/bahasa-skills -->\n`), `${locale.readme}: credit comment is not the last line`);
+    else assert.ok(md.endsWith("</details>\n") && !md.includes("alvinindra"), `${locale.readme}: English README should not carry the credit comment`);
   }
   assert.equal(content.stats.card.light, "https://f-wafa.vercel.app/readme/stats.svg");
   assert.equal(content.stats.card.dark, "https://f-wafa.vercel.app/readme/stats.svg?theme=dark");
@@ -220,8 +221,14 @@ try {
       const stars = data.own[repo.name];
       assert.equal(cells[2], stars > 0 ? n(stars) : "—", `${locale.readme}: ${repo.name} stars column`);
     }
+    const moreRepos = Math.max(0, data.publicRepos - content.own.length);
+    const moreLine = locale.moreRepos.replace("{count}", n(moreRepos)).replace("{url}", `${content.github}?tab=repositories`);
+    if (moreRepos > 0) {
+      assert.ok(md.includes(moreLine), `${locale.readme}: missing more-repositories line`);
+      assert.ok(md.indexOf(moreLine) > md.indexOf(`[${content.own.at(-1).name}]`), `${locale.readme}: more-repositories line should sit under the table`);
+    }
   }
-  ok("the project table has a separate stars column and hides zeroes as an em dash");
+  ok("the project table has a separate stars column and a see-more line for hidden repositories");
 
   /* validate */
   {
@@ -231,6 +238,9 @@ try {
       (d) => { d.asOf = "2026-13-45"; },
       (d) => { d.asOf = "12/11/2026"; },
       (d) => { delete d.asOf; },
+      (d) => { delete d.publicRepos; },
+      (d) => { d.publicRepos = -1; },
+      (d) => { d.publicRepos = "5"; },
       (d) => { delete d.own; },
       (d) => { d.own.portfolio = -1; },
       (d) => { d.own.portfolio = 1.5; },
@@ -263,10 +273,11 @@ try {
 
   /* refresh */
   const json = (body, okay = true) => ({ ok: okay, status: okay ? 200 : 500, json: async () => body });
-  const goodFetch = async (url) => (/search\/issues/.test(url) ? json({ total_count: 2, incomplete_results: false }) : json({ stargazers_count: 7, forks_count: 1 }));
+  const goodFetch = async (url) => (/\/users\//.test(url) ? json({ public_repos: 5 }) : /search\/issues/.test(url) ? json({ total_count: 2, incomplete_results: false }) : json({ stargazers_count: 7, forks_count: 1 }));
   {
     const fresh = await refresh(goodFetch, "token", content, new Date("2026-11-26T12:00:00Z"));
     assert.equal(fresh.asOf, "2026-11-26");
+    assert.equal(fresh.publicRepos, 5);
     for (const repo of content.own) {
       assert.equal(fresh.own[repo.name], 7);
       assert.equal(fresh.ownForks[repo.name], 1);
@@ -279,8 +290,8 @@ try {
   }
   await assert.rejects(refresh(async () => json({}, false), "token", content), /failed/);
   await assert.rejects(refresh(async () => { throw new Error("offline"); }, "token", content), /offline/);
-  await assert.rejects(refresh(async (url) => (/search\/issues/.test(url) ? json({ total_count: 0, incomplete_results: false }) : json({ stargazers_count: 7, forks_count: 1 })), "token", { ...content, upstream: [{ repo: "example/demo" }] }), /merged PRs/);
-  await assert.rejects(refresh(async (url) => (/search\/issues/.test(url) ? json({ total_count: 2, incomplete_results: true }) : json({ stargazers_count: 7, forks_count: 1 })), "token", { ...content, upstream: [{ repo: "example/demo" }] }), /incomplete/);
+  await assert.rejects(refresh(async (url) => (/\/users\//.test(url) ? json({ public_repos: 5 }) : /search\/issues/.test(url) ? json({ total_count: 0, incomplete_results: false }) : json({ stargazers_count: 7, forks_count: 1 })), "token", { ...content, upstream: [{ repo: "example/demo" }] }), /merged PRs/);
+  await assert.rejects(refresh(async (url) => (/\/users\//.test(url) ? json({ public_repos: 5 }) : /search\/issues/.test(url) ? json({ total_count: 2, incomplete_results: true }) : json({ stargazers_count: 7, forks_count: 1 })), "token", { ...content, upstream: [{ repo: "example/demo" }] }), /incomplete/);
   ok("refresh returns valid data and rejects failed, incomplete, and zero-PR responses");
 
   /* CLI */

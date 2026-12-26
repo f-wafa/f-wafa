@@ -39,6 +39,7 @@ export function validate(data, content = defaultContent) {
   if (typeof data.asOf !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(data.asOf)) bad(`asOf must be YYYY-MM-DD, got ${JSON.stringify(data.asOf)}`);
   const date = new Date(`${data.asOf}T00:00:00Z`);
   if (Number.isNaN(date.getTime()) || date.toISOString().slice(0, 10) !== data.asOf) bad(`asOf is not a real date: ${data.asOf}`);
+  if (!isCount(data.publicRepos)) bad(`publicRepos must be a non-negative integer, got ${JSON.stringify(data.publicRepos)}`);
 
   if (!isObject(data.own)) bad("own is missing");
   if (!isObject(data.ownForks)) bad("ownForks is missing");
@@ -89,6 +90,12 @@ function buildReadme(data, content, locale, prefix) {
     push(`| [${repo.name}](${repo.href}) | ${cell(locale.repoDesc[repo.name])} | ${stars > 0 ? n(stars) : "—"} |`);
   }
   push("");
+  const moreRepos = Math.max(0, data.publicRepos - content.own.length);
+  if (moreRepos > 0) {
+    const url = `${content.github}?tab=repositories`;
+    push(locale.moreRepos.replace("{count}", n(moreRepos)).replace("{url}", url));
+    push("");
+  }
   if (content.upstream.length) {
     push(`### ${locale.upstreamHeading}`);
     push("");
@@ -126,8 +133,10 @@ function buildReadme(data, content, locale, prefix) {
   push("");
   push("</details>");
   push("");
-  push(CREDIT);
-  push("");
+  if (locale.dir === "id") {
+    push(CREDIT);
+    push("");
+  }
 
   return out.join("\n");
 }
@@ -173,7 +182,10 @@ export async function refresh(fetchImpl, token, content = defaultContent, now = 
     return response.json();
   };
 
-  const data = { asOf: now.toISOString().slice(0, 10), own: {}, ownForks: {}, upstream: {} };
+  const data = { asOf: now.toISOString().slice(0, 10), publicRepos: 0, own: {}, ownForks: {}, upstream: {} };
+
+  const user = await get(`https://api.github.com/users/${content.login}`);
+  data.publicRepos = user.public_repos;
 
   for (const repo of content.own) {
     const json = await get(`https://api.github.com/repos/${content.login}/${repo.name}`);

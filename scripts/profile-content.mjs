@@ -75,6 +75,7 @@ export const content = {
       switcher: '<p><b>English</b> · <a href="README.id.md">Bahasa Indonesia</a></p>',
       tagline: "Networking at school, web after class. I build small web tools for my own everyday problems.",
       reposHeading: "## Projects",
+      moreRepos: "[See {count} more repositories on GitHub →]({url})",
       table: { repo: "Project", what: "What it is", stars: "Stars", forks: "Forks", merged: "Merged PRs" },
       repoDesc: {
         portfolio: "My portfolio site: layout, writing, and a WebGL hero, all in one repository.",
@@ -102,6 +103,7 @@ export const content = {
       switcher: '<p><a href="README.md">English</a> · <b>Bahasa Indonesia</b></p>',
       tagline: "Jaringan di sekolah, web sepulang sekolah. Saya bikin alat web kecil untuk urusan saya sendiri.",
       reposHeading: "## Proyek",
+      moreRepos: "[Lihat {count} repo lainnya di GitHub →]({url})",
       table: { repo: "Proyek", what: "Apa isinya", stars: "Bintang", forks: "Fork", merged: "PR digabung" },
       repoDesc: {
         portfolio: "Situs portofolio saya: tata letak, tulisan, dan pembuka WebGL, semuanya di satu repo.",
