@@ -149,7 +149,7 @@ try {
       assert.ok(details.includes(`<source media="(prefers-color-scheme: dark)" srcset="${esc(content.stats[key].dark)}">`), `${locale.readme}: no dark ${key}`);
       assert.ok(details.includes(`<img src="${esc(content.stats[key].light)}" alt="${alt}" />`), `${locale.readme}: no light ${key}`);
     }
-    assert.ok(md.endsWith("</details>\n"), `${locale.readme}: stats block is not the last section`);
+    assert.ok(md.endsWith(`</details>\n\n<!-- https://github.com/alvinindra/bahasa-skills -->\n`), `${locale.readme}: credit comment is not the last line`);
   }
   assert.equal(content.stats.card.light, "https://f-wafa.vercel.app/readme/stats.svg");
   assert.equal(content.stats.card.dark, "https://f-wafa.vercel.app/readme/stats.svg?theme=dark");
