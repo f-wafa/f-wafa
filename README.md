@@ -19,8 +19,16 @@
 | [portfolio](https://github.com/f-wafa/portfolio) | My portfolio site: layout, writing, and a WebGL hero, all in one repository. | — |
 | [code-to-snippet](https://github.com/f-wafa/code-to-snippet) | A browser tool that turns plain code into VS Code snippets, escaping and tab stops included. | — |
 | [taskvas](https://github.com/f-wafa/taskvas) | A local task board and Figma-like canvas where AI agents write plain HTML/CSS prototypes for you to review on 127.0.0.1. | 1 |
+| [recall](https://github.com/f-wafa/recall) | A static study checklist that turns exam spreadsheets, handouts, slides, and PDFs into checkable items, entirely in the browser. | — |
 
 [See 2 more repositories on GitHub →](https://github.com/f-wafa?tab=repositories)
+
+## Preview
+
+<p align="center">
+  <img src="assets/preview/recall.webp" alt="Recall home page in Indonesian: the headline Dari tumpukan berkas ke satu checklist belajar beside a sample Biologi checklist sheet, with a Bahasa Indonesia tag in the corner." width="720">
+</p>
+<p align="center">Recall turns exam handouts into one study checklist, entirely in the browser. It is my first Indonesian-language website.</p>
 
 ## About
 

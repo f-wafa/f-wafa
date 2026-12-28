@@ -1,15 +1,17 @@
 {
-  "asOf": "2026-12-27",
-  "publicRepos": 5,
+  "asOf": "2026-12-28",
+  "publicRepos": 6,
   "own": {
     "portfolio": 0,
     "code-to-snippet": 0,
-    "taskvas": 1
+    "taskvas": 1,
+    "recall": 0
   },
   "ownForks": {
     "portfolio": 0,
     "code-to-snippet": 0,
-    "taskvas": 0
+    "taskvas": 0,
+    "recall": 0
   },
   "upstream": {}
 }

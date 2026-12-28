@@ -19,8 +19,16 @@
 | [portfolio](https://github.com/f-wafa/portfolio) | Situs portofolio saya: tata letak, tulisan, dan pembuka WebGL, semuanya di satu repo. | — |
 | [code-to-snippet](https://github.com/f-wafa/code-to-snippet) | Alat browser yang mengubah kode jadi snippet VS Code, lengkap dengan escaping dan tab stop. | — |
 | [taskvas](https://github.com/f-wafa/taskvas) | Papan tugas dan kanvas ala Figma yang jalan di komputer sendiri. Agen AI menulis prototipe HTML/CSS polos untuk ditinjau di 127.0.0.1. | 1 |
+| [recall](https://github.com/f-wafa/recall) | Checklist belajar statis yang mengubah kisi-kisi, handout, slide, dan PDF jadi butir yang bisa dicentang, sepenuhnya di peramban. | — |
 
 [Lihat 2 repo lainnya di GitHub →](https://github.com/f-wafa?tab=repositories)
+
+## Cuplikan
+
+<p align="center">
+  <img src="assets/preview/recall.webp" alt="Halaman utama Recall berbahasa Indonesia: judul Dari tumpukan berkas ke satu checklist belajar di samping contoh lembar checklist Biologi, dengan label Bahasa Indonesia di pojok." width="720">
+</p>
+<p align="center">Recall mengubah berkas materi ujian jadi satu checklist belajar, sepenuhnya di peramban. Ini situs berbahasa Indonesia pertama saya.</p>
 
 ## Tentang
 
