@@ -23,13 +23,6 @@
 
 [See 2 more repositories on GitHub →](https://github.com/f-wafa?tab=repositories)
 
-## Preview
-
-<p align="center">
-  <img src="assets/preview/recall.webp" alt="Recall home page in Indonesian: the headline Dari tumpukan berkas ke satu checklist belajar beside a sample Biologi checklist sheet, with a Bahasa Indonesia tag in the corner." width="720">
-</p>
-<p align="center">Recall turns exam handouts into one study checklist, entirely in the browser. It is my first Indonesian-language website.</p>
-
 ## About
 
 I'm Faiz, an SMK student in Computer Network Engineering (TKJ) in Indonesia. Most of my school week goes to networking; web development starts after class. I usually read docs, build small tools, and fix bugs until I really understand them.

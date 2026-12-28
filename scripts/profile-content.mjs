@@ -43,7 +43,6 @@ export const content = {
   socials: SOCIALS,
   techStack: TECH_STACK,
   own: OWN,
-  previewImage: "assets/preview/recall.webp",
 
   /* Other people's repositories that took a pull request from @f-wafa.
      Empty today, but the generator already knows how to render the table. */
@@ -85,9 +84,6 @@ export const content = {
         taskvas: "A local task board and Figma-like canvas where AI agents write plain HTML/CSS prototypes for you to review on 127.0.0.1.",
         recall: "A static study checklist that turns exam spreadsheets, handouts, slides, and PDFs into checkable items, entirely in the browser.",
       },
-      previewHeading: "## Preview",
-      previewAlt: "Recall home page in Indonesian: the headline Dari tumpukan berkas ke satu checklist belajar beside a sample Biologi checklist sheet, with a Bahasa Indonesia tag in the corner.",
-      previewCaption: "Recall turns exam handouts into one study checklist, entirely in the browser. It is my first Indonesian-language website.",
       aboutHeading: "## About",
       aboutBody: [
         "I'm Faiz, an SMK student in Computer Network Engineering (TKJ) in Indonesia. Most of my school week goes to networking; web development starts after class. I usually read docs, build small tools, and fix bugs until I really understand them.",
@@ -117,9 +113,6 @@ export const content = {
         taskvas: "Papan tugas dan kanvas ala Figma yang jalan di komputer sendiri. Agen AI menulis prototipe HTML/CSS polos untuk ditinjau di 127.0.0.1.",
         recall: "Checklist belajar statis yang mengubah kisi-kisi, handout, slide, dan PDF jadi butir yang bisa dicentang, sepenuhnya di peramban.",
       },
-      previewHeading: "## Cuplikan",
-      previewAlt: "Halaman utama Recall berbahasa Indonesia: judul Dari tumpukan berkas ke satu checklist belajar di samping contoh lembar checklist Biologi, dengan label Bahasa Indonesia di pojok.",
-      previewCaption: "Recall mengubah berkas materi ujian jadi satu checklist belajar, sepenuhnya di peramban. Ini situs berbahasa Indonesia pertama saya.",
       aboutHeading: "## Tentang",
       aboutBody: [
         "Saya Faiz, siswa SMK jurusan Teknik Komputer dan Jaringan (TKJ) di Indonesia. Sebagian besar minggu sekolah habis untuk belajar jaringan; ngoding web baru mulai sepulang sekolah. Biasanya saya baca dokumentasi, bikin alat kecil, lalu membereskan bug sampai benar-benar paham.",

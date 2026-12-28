@@ -23,13 +23,6 @@
 
 [Lihat 2 repo lainnya di GitHub →](https://github.com/f-wafa?tab=repositories)
 
-## Cuplikan
-
-<p align="center">
-  <img src="assets/preview/recall.webp" alt="Halaman utama Recall berbahasa Indonesia: judul Dari tumpukan berkas ke satu checklist belajar di samping contoh lembar checklist Biologi, dengan label Bahasa Indonesia di pojok." width="720">
-</p>
-<p align="center">Recall mengubah berkas materi ujian jadi satu checklist belajar, sepenuhnya di peramban. Ini situs berbahasa Indonesia pertama saya.</p>
-
 ## Tentang
 
 Saya Faiz, siswa SMK jurusan Teknik Komputer dan Jaringan (TKJ) di Indonesia. Sebagian besar minggu sekolah habis untuk belajar jaringan; ngoding web baru mulai sepulang sekolah. Biasanya saya baca dokumentasi, bikin alat kecil, lalu membereskan bug sampai benar-benar paham.

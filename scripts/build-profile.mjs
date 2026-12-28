@@ -108,14 +108,6 @@ function buildReadme(data, content, locale, prefix) {
     push("");
   }
 
-  push(locale.previewHeading);
-  push("");
-  push('<p align="center">');
-  push(`  <img src="${exAttr(content.previewImage)}" alt="${exAttr(locale.previewAlt)}" width="720">`);
-  push("</p>");
-  push(`<p align="center">${locale.previewCaption}</p>`);
-  push("");
-
   push(locale.aboutHeading);
   push("");
   for (const paragraph of locale.aboutBody) {
